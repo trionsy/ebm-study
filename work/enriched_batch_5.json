@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "ebm-121",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0412"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "下列属于临床实践指南改编方法 9 个模块的是( )",
+    "options": [
+      "A.准备框架",
+      "B.检索和筛选指南",
+      "C.评价指南",
+      "D.外部审稿",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据ADAPTE指南改编流程及临床实践指南方法学；准备、检索筛选、评价和外部评审均属规范环节。",
+    "explanation": "选E。A准备框架是改编启动阶段，用于明确组织、人员和任务；B检索和筛选指南用于找到与目标问题相关的现有指南；C评价指南要判断其方法学质量、内容及适用性；D外部审稿由目标使用者或相关专家审查可接受性与可操作性。四者均属于指南改编流程，故“以上描述均正确”。",
+    "mnemonic": "指南改编四抓手：先搭架，再检索；评质量，请外审。",
+    "pitfall": "改编不是照搬现成指南，仍须评价质量、适配本地情境并外部评审。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-122",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0415"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "下列属于指南适用性评价的是( )",
+    "options": [
+      "A.是否回答了临床需要解决的问题",
+      "B.组织机构方面",
+      "C.患者方面",
+      "D.经济方面",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据AGREE II适用性领域及指南本地化评价原则，需同时考虑问题相关性、患者、组织与资源。",
+    "explanation": "选E。A考察指南内容与本地临床问题是否匹配，是适用性的前提；B组织机构方面包括人员、设备、流程和实施条件；C患者方面包括价值观、偏好、可接受性及可及性；D经济方面涉及成本、资源消耗与支付能力。因此四项均是适用性评价内容。",
+    "mnemonic": "适用性看四方：问题、患者、组织、钱。",
+    "pitfall": "方法学质量高不等于本地一定可用，质量评价与适用性评价不能混为一谈。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-123",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0418"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "临床实践指南根据制定的方法或用户不同进行分类,可包含( )",
+    "options": [
+      "A.循证临床实践指南",
+      "B.基于专家共识的指南",
+      "C.医疗实践指南",
+      "D.患者指南",
+      "E.政府指南"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据临床实践指南常用分类：按制定方法分循证与专家共识指南，按使用者分医疗实践与患者指南。",
+    "explanation": "选A、B、C、D。A循证指南以系统检索和证据评价为基础；B专家共识指南在证据不足或需凝练共识时形成；C医疗实践指南面向医疗专业人员；D患者指南用患者可理解的方式呈现建议。E“政府指南”只描述发布或组织主体，不是与题干相对应的独立方法学或用户分类。",
+    "mnemonic": "方法看“证据、共识”，用户看“医护、患者”。",
+    "pitfall": "发布机构是谁不等于制定方法或目标用户，勿把“政府指南”机械并入。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-124",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0422"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "证据综合的三种主要形式包括( )",
+    "options": [
+      "A.系统评价",
+      "B.临床实践指南",
+      "C.证据总结",
+      "D.个案报告",
+      "E.质性研究"
+    ],
+    "originalAnswer": "ABC",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据证据综合与知识转化课程体系，常见综合产品为系统评价、证据总结和临床实践指南。",
+    "explanation": "选A、B、C。A系统评价针对明确问题系统检索、筛选、评价并综合研究；B指南在证据基础上结合获益风险、价值观和资源形成推荐；C证据总结面向实践问题提炼可用证据。D个案报告和E质性研究都可成为原始证据来源，但本身不是这里所说的证据综合产品。",
+    "mnemonic": "综合三产品：系统评价、指南、证据总结。",
+    "pitfall": "原始研究可以提供证据，但不能与证据综合形式画等号。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-125",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0425"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "证据总结完成之后,为促进临床转化,可以开发哪些传播工具( )",
+    "options": [
+      "A.临床核查表/Checklist",
+      "B.健康教育海报、宣教单页",
+      "C.操作流程图",
+      "D.培训手册",
+      "E.短视频科普材料"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据知识转化与实施科学中的受众适配原则，证据可转化为核查表、流程、培训及患者教育材料。",
+    "explanation": "选A、B、C、D、E。A核查表帮助执行者逐项落实关键措施；B海报和单页适合患者及家属教育；C流程图把复杂步骤转成直观路径；D培训手册支持系统培训与同质化操作；E短视频便于低门槛、广泛传播。工具不同但均可服务证据传播，选择时应匹配使用者、场景与核心信息。",
+    "mnemonic": "证据落地五件套：查、教、画、训、播。",
+    "pitfall": "传播工具只是载体，内容仍须忠于证据并标明适用人群与更新日期。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-126",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0428"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "证据汇总过程中遇到证据冲突,处理原则错误的是( )",
+    "options": [
+      "A.遵循高质量证据优先",
+      "B.新发表证据优先",
+      "C.直接采纳样本量最小的研究",
+      "D.直接舍弃所有冲突证据",
+      "E.主观选择自己临床经验认同的证据"
+    ],
+    "originalAnswer": "CDE",
+    "verifiedAnswer": [
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据证据综合的透明、可重复原则，冲突应按质量、适用性、时效和一致性审慎处理，而非任意取舍。",
+    "explanation": "本题为反向多选，选C、D、E。A高质量证据优先正确，但还须考察偏倚风险与适用性；B新证据优先强调时效，且不能脱离质量单看年份。C错误：小样本通常精度更低，不能直接优先。D错误：冲突应调查原因并如实呈现，不能全部舍弃。E错误：以个人经验代替规范评价会造成选择偏倚。",
+    "mnemonic": "冲突处理看质、新、适、因，不凭小、丢、己。",
+    "pitfall": "“最新”不等于“最好”，必须同时判断研究质量和临床适用性。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-127",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0431"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "在 6S 证据金字塔中,可以检索到指南、系统评价、证据总结的资源来源有( )",
+    "options": [
+      "A.JBI、Cochrane Library",
+      "B.NICE、SIGN、NGC",
+      "C.AHA、ACC、ESC 专业学会网站",
+      "D.知网、万方、CBM、PubMed",
+      "E.普通网络科普公众号"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据6S证据检索层级及常用资源：JBI/Cochrane、指南库、专业学会和文献数据库均可提供综合证据。",
+    "explanation": "选A、B、C、D。A JBI与Cochrane Library可获取系统评价或证据总结；B NICE、SIGN、NGC是指南相关资源，其中NGC历史资源已停止原网站更新，现检索时也应注意可及性；C AHA、ACC、ESC等专业学会发布指南与科学声明；D综合数据库可检索指南、系统评价或证据总结，只是PubMed等还包含大量原始研究。E普通科普公众号通常缺乏可核验的规范制作过程，不能作为可靠专业证据首选来源。",
+    "mnemonic": "JBI考科找综合，NICE学会找指南，数据库再补全。",
+    "pitfall": "数据库里“能检索到”不表示其中所有文章都属于高等级证据。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-128",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0434"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "多选",
+    "stem": "证据总结选题四原则包含( )",
+    "options": [
+      "A.立足临床实际需要",
+      "B.避免重复更新",
+      "C.具备充足证据基础",
+      "D.选题充分聚焦,不宜过大",
+      "E.优先选择没有任何文献的全新问题"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据证据总结选题原则：临床重要、避免不必要重复、证据基础可支持且问题边界清晰。",
+    "explanation": "选A、B、C、D。A立足真实临床需求才能体现转化价值；B检索既有高质量证据总结和指南，可避免无意义重复，并明确更新必要性；C需有一定数量和质量的研究支撑；D聚焦人群、干预和结局，保证工作可行。E错误：完全没有任何文献通常意味着证据不足，不能为“全新”而选题。",
+    "mnemonic": "选题四字：需、新、证、焦。",
+    "pitfall": "避免重复不是拒绝更新；证据变化或旧总结过时，恰恰可能构成更新理由。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-129",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0437"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "证据总结完整制作六步骤正确顺序是( )",
+    "options": [
+      "A.问题确立→结构化证据检索→证据筛选→证据质量评价→证据汇总分级→形成实践意见",
+      "B.证据检索→问题确立→证据筛选→证据汇总→质量评价→形成建议",
+      "C.问题确立→证据筛选→证据检索→证据质量→汇总分级→形成意见",
+      "D.问题确立→结构化证据检索→证据质量评价→证据筛选→汇总分级→形成意见",
+      "E.证据检索→证据筛选→问题确立→证据评价→汇总→形成实践意见"
+    ],
+    "originalAnswer": "A",
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据证据总结标准制作流程：先结构化问题，再检索、筛选、评价、汇总分级，最后形成实践建议。",
+    "explanation": "选A。正确逻辑是“问题确立→结构化检索→证据筛选→质量评价→汇总分级→实践意见”。B、E把检索放在问题之前，会导致检索无明确边界；C先筛选再检索不可能执行；D把质量评价放在筛选之前，会评价大量不相关全文，顺序不规范。先确定纳排标准再筛选，筛选后的合格证据才进入质量评价与综合。",
+    "mnemonic": "问—检—筛—评—汇—荐，六步顺着来。",
+    "pitfall": "质量评价的对象是纳入证据，不是数据库里未经筛选的全部记录。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-130",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0440"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "对临床实践指南进行方法学质量评价,推荐使用的工具为( )",
+    "options": [
+      "A.AMSTAR 2",
+      "B.JBI 专家共识评价工具",
+      "C.AGREE II",
+      "D.CASE",
+      "E.GRADE"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "AGREE II是国际通用的临床实践指南方法学质量评价工具；AMSTAR 2用于系统评价，GRADE用于证据 certainty 与推荐强度。",
+    "explanation": "选C，AGREE II从范围和目的、参与人员、制定严谨性、表达清晰性、适用性、编辑独立性等领域评价指南。A AMSTAR 2主要评价系统评价方法学质量；B JBI专家共识工具用于意见或共识类文本；D CASE不是本题所指标准指南评价工具；E GRADE用于证据体质量分级和推荐形成，不能替代AGREE II。",
+    "mnemonic": "指南AGREE，系统AMSTAR，分级GRADE。",
+    "pitfall": "不要把“评价指南质量”与“给指南中的证据分级”混为一事。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-131",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0443"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "按照 6S 证据金字塔模型,证据检索的正确检索顺序为( )",
+    "options": [
+      "A.自下而上,优先检索原始研究",
+      "B.自上而下,优先检索证据总结、指南知识库",
+      "C.优先检索中文数据库,再检索指南网",
+      "D.优先检索期刊原始论文,再看系统评价",
+      "E.不分顺序,随机检索数据库"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据6S证据模型，优先查询高度综合、可直接服务决策的资源，再逐级下移至原始研究。",
+    "explanation": "选B。6S检索强调自上而下，先找系统、总结、综合摘要等资源，本题语境下优先证据总结和指南知识库；若高层级证据不存在、过时或不适用，再检索系统评价及原始研究。A、D从原始研究开始效率低且易受单篇研究误导；C不能机械以中文数据库优先；E随机检索缺乏可重复性，也无法保证证据质量。",
+    "mnemonic": "找证据，站塔尖；不够新，再下沿。",
+    "pitfall": "自上而下是检索效率原则，并非要求无条件接受高层级资源。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-132",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0446"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "在制作证据总结,构建循证问题时,专门用于证据总结与临床转化的框架是( )",
+    "options": [
+      "A.PICOS",
+      "B.PEO",
+      "C.PIPOST",
+      "D.SPIDER",
+      "E.FINER"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据JBI证据应用中的PIPOST框架：人群、干预、专业人员、结局、场所和证据类型。",
+    "explanation": "选C，PIPOST专门帮助构建证据总结及临床转化问题：P人群、I干预、P专业人员、O结局、S场所、T证据类型。A PICOS常用于干预性系统评价，最后的S通常指研究设计；B PEO常用于质性或暴露相关问题；D SPIDER常用于质性/混合方法检索；E FINER用于评价研究问题是否可行、有趣、创新、合伦理和相关，不是实践问题的结构框架。",
+    "mnemonic": "转化问题PIPOST：人干专结场证据。",
+    "pitfall": "PIPOST中第二个P是专业人员，最后一个T是证据类型。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-133",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0449"
+    ],
+    "section": "课程章节测试 13.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "证据总结是由哪一种研究方法演变而来( )",
+    "options": [
+      "A.Meta 分析",
+      "B.快速综述(rapid review)",
+      "C.系统评价",
+      "D.原始随机对照研究",
+      "E.横断面调查"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按本课程证据总结产品定义，其形式由快速综述发展而来；快速综述以简化、加速系统综述流程回应决策需求。",
+    "explanation": "选B，快速综述。本题采用课程中的定义：证据总结由快速综述演变而来，强调在较短时间内为临床决策提炼可用证据。A Meta分析是对可合并定量结果的统计方法，不是所有证据总结都包含；C系统评价是证据总结的重要来源和方法学基础，但按本题口径不是演变答案；D随机对照试验与E横断面调查均属原始研究设计。",
+    "mnemonic": "证据总结求快用，快速综述是源头。",
+    "pitfall": "“由快速综述演变”是课程特定产品定义，不要把证据总结误解为删减版Meta分析。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-134",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0453"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "以下哪几项属于卫生技术的范畴( )",
+    "options": [
+      "A.药物",
+      "B.医疗器械",
+      "C.医学信息系统",
+      "D.行政管理体系",
+      "E.医疗方案"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据WHO卫生技术广义定义，涵盖药物、器械、程序、信息系统以及组织和管理体系。",
+    "explanation": "选A、B、C、D、E。A药物与B医疗器械是最直观的技术；C医学信息系统支持诊疗和管理；D行政管理体系影响服务组织、资源配置与质量；E医疗方案体现诊疗程序和干预策略。卫生技术不仅指“机器”，也包括用于预防、诊断、治疗、康复及卫生服务组织的知识和组织方式。",
+    "mnemonic": "药械信管案，软硬技术都算。",
+    "pitfall": "看到“管理体系”不要排除，卫生技术同时包括硬件与组织管理。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-135",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0456"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "卫生技术评估主要是评估卫生技术的( )",
+    "options": [
+      "A.技术特性",
+      "B.安全性",
+      "C.有效性",
+      "D.经济性",
+      "E.伦理适应性"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA核心评价维度，综合考察技术特性、安全性、有效性、经济性以及社会伦理与组织影响。",
+    "explanation": "选A、B、C、D、E。A技术特性描述性能、成熟度及使用条件；B安全性关注不良事件与风险可接受性；C有效性关注预期健康获益；D经济性比较成本与产出；E伦理适应性关注自主、公平、隐私、社会价值和法规。HTA强调多维综合，而非只问“有没有效”或“贵不贵”。",
+    "mnemonic": "技安效经伦，五维评技术。",
+    "pitfall": "安全与有效是首要临床条件，但完整HTA不能只评价这两项。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-136",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0459"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "以下哪些属于评估指标中的结果指标( )",
+    "options": [
+      "A.发病率",
+      "B.病死率",
+      "C.治愈率",
+      "D.血糖值",
+      "E.血脂"
+    ],
+    "originalAnswer": "ABC",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按课程HTA指标分类，发病率、病死率、治愈率属于健康结果指标；血糖、血脂为中间或替代指标。",
+    "explanation": "选A、B、C。A发病率反映新发病例发生，B病死率反映患病者死亡结局，C治愈率反映治疗后的健康结局，均属于本题的结果指标。D血糖值与E血脂是生化测量值，通常作为中间或替代指标，可帮助预测结局，但不能与患者重要健康结局直接等同。",
+    "mnemonic": "发病、病死、治愈看结局；血糖、血脂是中间站。",
+    "pitfall": "替代指标改善不必然证明患者活得更久或生活质量更好。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-137",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0462"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "以下哪几项可以用来评估效应值( )",
+    "options": [
+      "A.标准博弈法",
+      "B.时间交换法",
+      "C.健康效用指数",
+      "D.欧洲五维量表",
+      "E.福祉质量量表"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据健康效用测量方法，标准博弈、时间权衡及HUI、EQ-5D、QWB等量表可获得健康效用或效应权重。",
+    "explanation": "选A、B、C、D、E。A标准博弈法在确定健康状态与风险选择间测量偏好；B时间交换法即时间权衡法，以寿命时间交换估计效用；C健康效用指数HUI、D欧洲五维量表EQ-5D、E福祉质量量表QWB均可借助健康状态描述和赋值体系得到效用权重。这些方法服务于QALY及成本-效用分析，但适用人群和赋值体系可能不同。",
+    "mnemonic": "博弈换时间，HUI、EQ、QWB量效用。",
+    "pitfall": "效应值、临床效果指标与健康效用权重不是同一概念，本题指后者。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-138",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0465"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "卫生技术的社会伦理评估指标主要涉及( )",
+    "options": [
+      "A.社会价值",
+      "B.生命伦理",
+      "C.法律法规",
+      "D.复杂性",
+      "E.经济性"
+    ],
+    "originalAnswer": "ABC",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA社会伦理维度，主要考察社会价值、生命伦理与法律法规；复杂性和经济性属于其他维度。",
+    "explanation": "选A、B、C。A社会价值涉及公平、可接受性和公众利益；B生命伦理涉及自主、不伤害、受益、公正与生命尊严；C法律法规关注合法合规和权利保障。D复杂性更偏技术或组织实施特征，E经济性是独立的资源投入产出维度，均不属于本题所限定的社会伦理核心指标。",
+    "mnemonic": "社会伦理三件事：价值、生命、法律。",
+    "pitfall": "“伦理适应性”是综合维度之一，但不能把所有评价内容都装进伦理。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-139",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0468"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "以下哪几项是卫生技术应用于临床的首要条件( )",
+    "options": [
+      "A.经济性",
+      "B.伦理适应性",
+      "C.安全性",
+      "D.有效性",
+      "E.社会适应性"
+    ],
+    "originalAnswer": "CD",
+    "verifiedAnswer": [
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA基本决策逻辑，技术进入临床首先必须证明可接受的获益与风险，即有效且安全。",
+    "explanation": "选C、D。安全性确保风险处于可接受范围，有效性确保技术能够产生预期健康获益，两者是临床应用的首要条件。A经济性、B伦理适应性和E社会适应性同样重要，会影响是否推广、支付及如何实施，但在本题“首要条件”的限定下不能替代安全与有效；无效或不安全的技术即使便宜也不应常规应用。",
+    "mnemonic": "入门先看安与效，推广再谈经伦社。",
+    "pitfall": "“首先”与“综合评价”不同，题目问首要条件时优先抓安全和有效。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-140",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0471"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "以下哪些技术应该进行卫生技术评估( )",
+    "options": [
+      "A.新出现的卫生技术",
+      "B.单位成本高的卫生技术",
+      "C.存在一定伦理、法律问题的卫生技术",
+      "D.评估结果可能会改变实践而影响临床结局的技术",
+      "E.累计成本高的卫生技术"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA优先选题原则，创新性、高成本、重大伦理法律争议及可能改变实践的技术均值得评估。",
+    "explanation": "选A、B、C、D、E。A新技术的不确定性通常较大；B单位成本高与E累计成本高分别体现单次资源负担和总体预算影响；C伦理法律问题需在推广前识别；D若结果可能改变实践和临床结局，评估更具决策价值。HTA资源有限时，应优先考虑影响大、争议大或能改变决策者。",
+    "mnemonic": "新、贵、有争议、能改实践，都要评。",
+    "pitfall": "单位成本高与累计成本高不是一回事，但二者都是优先评估理由。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-141",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0474"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "卫生技术评估的研究过程包括( )",
+    "options": [
+      "A.确认",
+      "B.研究",
+      "C.整合",
+      "D.传播",
+      "E.维持"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按课程HTA过程分类，包括确认、研究、整合与传播；“维持”不属于该四阶段序列。",
+    "explanation": "选A、B、C、D。A确认是明确决策问题、范围和优先主题；B研究是系统检索并收集安全、有效、经济及伦理等证据；C整合是评价证据并形成综合判断与建议；D传播是把结果传达给相应决策者并促进使用。E维持不是本题所列标准研究过程，后续监测和更新可另作管理环节。",
+    "mnemonic": "HTA四步走：确认—研究—整合—传播。",
+    "pitfall": "评估报告写完不等于过程结束，结果还需有效传播和转化。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-142",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0477"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "多选",
+    "stem": "卫生技术评估的结果可影响( )",
+    "options": [
+      "A.影响患者及家属的选择",
+      "B.影响医生的决策及技术使用率",
+      "C.影响政府的政策",
+      "D.影响医保付费政策",
+      "E.影响医院经费的投入"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA多层级决策用途，可服务患者、临床人员、医院管理者、政府与支付方。",
+    "explanation": "选A、B、C、D、E。A患者和家属可借证据了解获益风险并参与共同决策；B医生决策和技术使用率会受推荐影响；C政府可据此制定准入、监管和配置政策；D医保支付方可决定覆盖范围和支付条件；E医院可据此安排设备、人员和经费。HTA的价值正在于把证据转成不同层级的行动依据。",
+    "mnemonic": "患者用、医生用，政府医保医院都用。",
+    "pitfall": "HTA不只服务政府宏观决策，也能支持临床与个体层面决策。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-143",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0480"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "卫生技术评估的意义除外( )",
+    "options": [
+      "A.有利于确保患者安全",
+      "B.为各类决策者提供科学依据",
+      "C.为卫生资源配置提供决策依据",
+      "D.可权衡技术对社会发展的影响",
+      "E.可为患者决定是否接受该治疗提供依据"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按本题课程口径，HTA意义侧重群体层面的安全、决策、资源配置与社会影响；患者具体治疗仍需个体化共同决策。",
+    "explanation": "选E。A确保安全、B为决策者提供科学依据、C优化资源配置、D权衡社会影响，都是HTA的典型总体意义。E按原题设问被排除：具体患者是否接受治疗不能仅凭HTA结论决定，还须结合病情、偏好、可及性及医生判断。不过，HTA证据可以支持患者共同决策，因此E应理解为“不直接替患者作决定”，而非“对患者毫无参考价值”。",
+    "mnemonic": "HTA保安全、助决策、配资源、衡社会，不替患者拍板。",
+    "pitfall": "本题表述有概括性，勿把E误读成HTA不能为患者提供任何证据。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-144",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0483"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "在常规条件下将某技术应用于患者所产生的有效性为( )",
+    "options": [
+      "A.效力",
+      "B.效果",
+      "C.效益",
+      "D.效率",
+      "E.效应"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA术语：efficacy指理想条件下效力，effectiveness指常规真实条件下效果，efficiency指投入产出效率。",
+    "explanation": "选B，效果。常规临床实践中的患者依从性、人员水平和合并症更复杂，此时观察到的实际作用称“效果”。A效力通常指在严格控制、理想或试验条件下能否产生预期作用；C效益常将结果货币化；D效率强调以较少投入获得较大产出；E效应是更宽泛的作用或效应量表述，不是本题专用术语。",
+    "mnemonic": "理想看效力，常规看效果，投入产出看效率。",
+    "pitfall": "看到“常规条件”立即锁定效果，不要与理想条件下的效力混淆。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-145",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0486"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "通过比较某项卫生技术于备选方案在消耗相同的成本后获得的效果大小,或获得相同效果所消耗的成本多少,来确定选择方案的是( )",
+    "options": [
+      "A.最小成本分析",
+      "B.成本-效益分析",
+      "C.成本效果分析",
+      "D.成本分析",
+      "E.成本-效用分析"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据卫生经济学评价定义，成本-效果分析以自然临床单位计量结果，可比较同成本的效果或同效果的成本。",
+    "explanation": "选C，成本-效果分析。其效果用生命年、治愈人数、血压下降值等自然单位表示，常用于计算增量成本效果比。A最小成本分析前提是各方案效果等同，仅比较成本；B成本-效益分析把健康产出换算为货币；D成本分析只核算成本，不完整比较健康结果；E成本-效用分析采用QALY等偏好加权结局，是特殊形式。",
+    "mnemonic": "效果用自然单位，效用看QALY，效益换成钱。",
+    "pitfall": "题干“相同成本比效果、相同效果比成本”是成本-效果分析的典型定义。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-146",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0489"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "卫生技术评估的安全性特性中,某药物或技术可以被认为是“安全”,是指( )",
+    "options": [
+      "A.绝对安全的药物或技术",
+      "B.绝对有效的药物或技术",
+      "C.某药物或技术的风险可以被病人接受",
+      "D.某药物或技术的风险可以被病人、医生、社会及卫生政策制定者接受",
+      "E.某药物或技术的风险可以被卫生政策制定者接受"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA风险的相对性与可接受性原则，安全是多利益相关方基于获益风险作出的综合判断。",
+    "explanation": "选D。安全不是零风险，而是预期获益与潜在伤害权衡后，风险能被患者、医生、社会及政策制定者等相关方接受。A绝对安全在现实中几乎不存在；B“绝对有效”属于有效性且表述绝对化；C只考虑患者，忽略临床、公共卫生和监管视角；E只考虑政策制定者，范围同样过窄。",
+    "mnemonic": "安全非零险，多方可接受。",
+    "pitfall": "安全性与有效性要区分，且可接受风险会随人群和情境改变。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-147",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0492"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "传播卫生技术评估结果可采用( )",
+    "options": [
+      "A.发表论文",
+      "B.会议",
+      "C.电视广播",
+      "D.社区宣传",
+      "E.以上均可"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据知识传播的多渠道原则，HTA结果可通过学术、专业会议、大众媒体及社区宣传触达不同受众。",
+    "explanation": "选E。A论文适合完整呈现方法和结果，面向专业读者；B会议便于讨论与决策者互动；C电视广播覆盖广泛公众；D社区宣传有助于把结论转成易懂、可执行的信息。不同渠道各有所长，实际传播应按受众调整语言、详略和载体，同时避免夸大结论。",
+    "mnemonic": "文、会、电、社，评估结果多路传。",
+    "pitfall": "大众传播必须准确说明不确定性，不能把简化等同于失真。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-148",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0495"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "以下哪项不属于卫生技术伦理评估的内容( )",
+    "options": [
+      "A.该技术的应用是否会危及人的完整性",
+      "B.该技术的应用是否涉及社会价值观",
+      "C.该技术的应用是否会危及或改变医患关系",
+      "D.参与该项技术评估的人会有什么获益",
+      "E.该项技术是否具有安全性"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据HTA伦理评价范围，关注完整性、社会价值、医患关系及参与者获益；安全性属于独立技术评价维度。",
+    "explanation": "本题为“不属于”，选E。A人的完整性涉及身体、人格与尊严；B社会价值观涉及公平、文化和公众接受；C医患关系涉及信任、自主与责任；D参与者获益涉及风险受益及公正，均是伦理问题。E安全性主要评价不良事件、风险和获益风险平衡，虽与伦理相关，但在HTA分类中是独立维度，不属于本题限定的伦理评估内容。",
+    "mnemonic": "伦理看人和关系，安全单独评风险。",
+    "pitfall": "各评价维度互有关联，但考试分类时不要把安全性并入伦理。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-149",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0498"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "以下哪一项不是影响卫生技术评估结果产生影响的因素( )",
+    "options": [
+      "A.医院的级别",
+      "B.患者的病情",
+      "C.医务人员的能力及培训情况",
+      "D.医院的技术力量",
+      "E.当地的经济状况"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按课程对HTA结果应用环境的分类，主要受机构级别、人员培训、技术力量和地区经济等实施条件影响。",
+    "explanation": "选B。A医院级别、C医务人员能力与培训、D医院技术力量、E当地经济状况都会影响技术能否落地及评估结论能否产生实际影响。B患者病情是决定个体是否适合某项技术的重要临床因素，但按本题语境，它不是决定HTA结论在机构或地区产生影响的外部实施条件。",
+    "mnemonic": "落地看院、人、技、钱，个体病情另判断。",
+    "pitfall": "患者病情当然影响个体疗效，本题问的是评估结果产生实践影响的实施条件。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-150",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0501"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "在对急性心肌梗死的治疗方式进行安全性评估时,可以以下指标作为评价指标除外( )",
+    "options": [
+      "A.死亡率",
+      "B.冠脉再通率",
+      "C.胸痛发生率",
+      "D.术后并发症发生率",
+      "E.术中并发症发生率"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "按课程AMI技术评价指标分类，死亡和术式相关并发症反映安全，再通率反映技术成功，胸痛发生反映症状结局。",
+    "explanation": "按原题口径选C，胸痛发生率主要用于观察症状和临床效果，不是最直接的安全指标。A死亡率以及D术后、E术中并发症发生率直接反映伤害风险，属于安全性常用指标。B冠脉再通率主要反映血管开通与技术成功，通常是有效或过程指标，而非纯粹安全指标，因此本题分类较粗，理解时不要把再通率当作不良事件指标。",
+    "mnemonic": "安全盯死亡和并发症，再通胸痛看效果。",
+    "pitfall": "本题最需警惕B也有有效性色彩，不能据此推广为“再通率属于安全指标”。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-151",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0504"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "一项高费用的卫生技术的推广涉及最主要的问题可能是( )",
+    "options": [
+      "A.有效性",
+      "B.安全性",
+      "C.伦理性",
+      "D.公平性",
+      "E.时效性"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据卫生资源配置与公平性原则，高成本技术推广可能限制可及性并扩大人群间健康差距。",
+    "explanation": "选D，公平性。高费用会占用大量卫生资源，并可能使经济能力、地区或医保待遇不同的人群获得技术的机会不同，因此推广时最突出的是公平可及和机会成本问题。A有效性和B安全性是任何技术的基本前提，C伦理性范围更宽，E时效性强调及时性，但都不像公平性直接对应“高费用推广”的核心矛盾。",
+    "mnemonic": "高费用推广，先问谁能用、谁被落下。",
+    "pitfall": "价格高不只是成本问题，还可能造成资源挤占与可及性不公平。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-152",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0507"
+    ],
+    "section": "课程章节测试 21.2",
+    "chapter": "病因/预后/卫生经济学评价",
+    "type": "单选",
+    "stem": "不属于快速卫生技术评估的特点的是( )",
+    "options": [
+      "A.全面性",
+      "B.时效性",
+      "C.有效性",
+      "D.可转化性",
+      "E.科学性"
+    ],
+    "originalAnswer": "A",
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "依据快速HTA方法，为满足近期决策而压缩范围或简化流程，强调及时、科学、有效和可转化，不追求全面覆盖。",
+    "explanation": "本题为“不属于”，选A。快速HTA通常在明确问题后聚焦最关键证据，缩短检索、评价或报告时间，因此不可能像完整HTA那样全面。B时效性是其核心优势；C有效性要求结果能支持现实决策；D可转化性强调建议可执行；E科学性要求即使加速也须方法透明、证据可靠。快速不等于随意，更不等于降低证据标准。",
+    "mnemonic": "快速HTA快而准、能用可转，不求面面俱到。",
+    "pitfall": "“快速”意味着有重点地简化流程，不是牺牲科学性或凭空下结论。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  }
+]

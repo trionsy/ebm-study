@@ -1,0 +1,13 @@
+# 原始附件（PDF/DOCX 大文件）不入库，站点只依赖渲染后的页图与装配数据
+source/
+
+# Python 缓存与临时检查产物
+__pycache__/
+*.pyc
+work/_inspect_out*.txt
+work/scripts/_inspect_data*.py
+work/_batch1_input_view.json
+
+# 系统杂项
+.DS_Store
+Thumbs.db

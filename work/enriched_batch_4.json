@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "ebm-087",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0302"
+    ],
+    "section": "课程章节测试 7.2",
+    "chapter": "临床研究设计与偏倚",
+    "type": "单选",
+    "stem": "在横断面研究的评价中,“是否采用有效、可信的方法测评暴露因素”主要关注( )",
+    "options": [
+      "A.研究对象的代表性",
+      "B.测量工具的信效度",
+      "C.样本量的充足性",
+      "D.统计方法的恰当性",
+      "E.结果报告的完整性"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "题干问的是“用什么方法测评暴露因素”是否有效、可信，这说的是测量工具本身好不好。B“测量工具的信效度”正好对应：“信度”是测得稳不稳（重复测结果一致），“效度”是测得准不准（真的测到了想测的暴露）。A“研究对象的代表性”讲的是抽样问题，对应的是“研究对象如何选取”这一条；C“样本量的充足性”讲的是把握度；D“统计方法的恰当性”讲的是数据分析；E“结果报告的完整性”讲的是报告是否齐全。这四项都是横断面研究评价的其他条目，与“测评暴露的方法”无关。",
+    "mnemonic": "测评暴露看工具，信度稳、效度准。",
+    "pitfall": "看到“有效、可信的方法测评”就找“信效度”，不要被“代表性、样本量”带走。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-088",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0306"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "系统评价与传统文献综述的重要区别在于( )",
+    "options": [
+      "A.是否制定检索策略",
+      "B.所选数据库的数量",
+      "C.参与的研究者数量",
+      "D.所纳入文献的数量",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "A",
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价与传统综述最根本的区别在于是否用一套事先制定、可以重复的规范方法来减少偏倚，其中最直观的一条就是“有没有明确的检索策略”。A 正确：系统评价必须预先制定检索策略（数据库、检索词、时间范围都写清楚），而传统综述通常不报告如何检索。B“数据库数量”、C“研究者数量”、D“纳入文献数量”都只是数量多少，传统综述也可能查很多数据库、很多人参与，不能作为本质区别。E 错误，因为 A 已正确。",
+    "mnemonic": "区别不在多与少，而在有没有“事先说清楚”的方法。",
+    "pitfall": "不要按“数量”思维去区分系统评价和传统综述。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-089",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0309"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "系统评价和传统文献综述的主要区别是( )",
+    "options": [
+      "A.参与的研究者数量",
+      "B.所选数据库的数量",
+      "C.减少偏倚的程度不同",
+      "D.所纳入文献的数量",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价与传统综述的本质区别是“减少偏倚的程度不同”：系统评价通过预先制定检索策略、明确的纳入排除标准、严格的文献质量评价、多人的独立筛选等手段，尽量减少选择偏倚、发表偏倚等，结论更可靠；传统综述没有这些约束，作者主观选择文献的空间大，偏倚难以控制。A、B、D 都只是数量上的差异，不是本质区别；E 错误。",
+    "mnemonic": "综述看作者口味，系统评价看规矩——差别就是偏倚大小。",
+    "pitfall": "凡是把区别说成“人数、库数、文献数”的选项都不是最佳答案。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-090",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0312"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "下列描述中,属于传统文献综述的特征的是( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本题要找“传统综述”的特征。C 正确：传统综述是作者对文献的一次性总结，通常不要求定期更新；而系统评价因新证据不断出现，需要定期更新。A“明确的检索策略”、B“明确的选择标准”、D“严格的评价方法”都是系统评价的特征，不是传统综述的特征。E“常集中于某一临床问题”是两者的共同点，不能作为传统综述的区分特征。",
+    "mnemonic": "传统综述：不定时更新、无检索策略、无选择标准、无严格评价。",
+    "pitfall": "本题问的是“传统综述”，不是系统评价，答案要反着选。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-091",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0315"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "循证医学总论",
+    "type": "单选",
+    "stem": "对文献质量的严格评价,应包括哪些方面( )",
+    "options": [
+      "A.内部真实性、外部真实性、临床适用性",
+      "B.内部真实性、临床重要性、临床适用性",
+      "C.外部真实性、临床重要性、临床适用性",
+      "D.内部真实性、外部真实性、临床重要性",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "A",
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "原卷答案为 A；课程章节测试 8.4 第 14 题（ebm-101）给出的组合与本题 A 项一致，可互相印证。部分教材将评价内容表述为“真实性、临床重要性、适用性”，做题以课程口径为准。",
+    "explanation": "文献质量的严格评价主要包括三个方面：A 内部真实性（研究方法是否可靠，结果是否可信）、外部真实性（结果能否外推到其他人群和场合，即临床适用性）以及临床适用性，这是本课程采用的表述，故 A 正确。B、D 分别把“临床重要性”与另两项组合，都不是课程所讲的完整组合；C 漏掉了最核心的内部真实性；E 错误。需要提醒：部分教材把评价内容表述为“真实性、临床重要性、适用性”，做题时以课程表述为准，核心都是先看内部真实性，再看能否外推和应用。",
+    "mnemonic": "评文献三件事：真不真（内部）、推不推得出去（外部）、用不用得上（适用）。",
+    "pitfall": "不同教材对“质量评价包括哪几方面”表述略有差异，考试以课程口径为准，但“内部真实性”永远排第一。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-092",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0318"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "循证医学总论",
+    "type": "单选",
+    "stem": "依照循证医学的视角,下列哪一项证据对临床实践最具有指导价值( )",
+    "options": [
+      "A.Meta 分析",
+      "B.案例分析",
+      "C.临床经验",
+      "D.传统综述",
+      "E.专业学术团体的意见"
+    ],
+    "originalAnswer": "A",
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学主张“证据要分级，当前可得的最佳证据优先”。选项中 A“Meta 分析”（对多个同质研究的定量合成，通常属于系统评价的一部分）在证据等级中位于较高位置，对临床实践最具指导价值。B 案例分析、C 临床经验、E 专业学术团体意见都属于等级较低的证据；D 传统综述没有严格方法学约束，等级也低于系统评价/Meta 分析。",
+    "mnemonic": "证据金字塔：系统评价/Meta 分析在顶端附近，经验、个案在底端。",
+    "pitfall": "循证医学并不否定经验，但“最”有指导价值的一定选等级最高的研究类型。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-093",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0321"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "系统评价对各单独研究的结果进行定量合成的统计方法是( )",
+    "options": [
+      "A.卡方检验",
+      "B.秩和检验",
+      "C.Meta 分析",
+      "D.T 检验",
+      "E.单因素分析"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价对各独立研究结果进行“定量合成”的统计方法就是 C Meta 分析：它按权重（通常与样本量或方差有关）把多个研究的效应量合并成一个总的效应估计。A 卡方检验用于比较率或分类资料关联；B 秩和检验是非参数比较方法；D T 检验用于两均数比较；E 单因素分析是笼统的说法。它们都只用于单个研究的数据分析，不能把多个研究的结果合成。",
+    "mnemonic": "多个研究合成一个数，就叫 Meta 分析。",
+    "pitfall": "题干关键词是“定量合成”，直接锁定 Meta 分析。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-094",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0324"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "系统评价中定量系统评价应用最多的分析是( )",
+    "options": [
+      "A.Pooled 分析",
+      "B.前瞻性的 Pooled 分析",
+      "C.Meta 分析",
+      "D.单因素分析",
+      "E.多因素分析"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "定量系统评价中应用最多的分析方法是 C Meta 分析，它把多个同类研究的效应量加权合并。A “Pooled 分析”通常指把各研究的原始数据合并后做一次统计（如 pooled analysis），并不是系统评价中最常用的方法；B 前瞻性的 Pooled 分析更少见；D、E 是一般统计方法，与“合成多个研究”无关。",
+    "mnemonic": "定量系统评价 = Meta 分析当主力。",
+    "pitfall": "Pooled（原始数据合并）与 Meta（结果合并）不是一回事，别被名字相近迷惑。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-095",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0327"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "关于 Meta 分析与系统评价的描述,正确的是( )",
+    "options": [
+      "A.系统评价一定要对相关研究的结果进行定量评价",
+      "B.系统评价一定要对相关研究的结果进行定量合成",
+      "C.Meta 分析是对多个目的相同、性质相近的医学研究所进行的一种定量综合分析方法",
+      "D.Meta 分析一定要将相关研究的结果进行定性合成"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "原文（docx-p0327）仅含 A—D 四个选项，题面完整、不影响作答。另：merged_bank 中 ebm-101 的 originalAnswer 末尾附带的“本章第 8 题原文仅显示 A—D 四个选项”注释，所指即本题。",
+    "explanation": "C 正确：Meta 分析的定义就是“对多个目的相同、性质相近的医学研究进行的一种定量综合分析方法”。A、B 错误：系统评价可以是定性的（当研究异质性过大或无法定量合成时，只做描述性分析），所以“一定要定量评价/定量合成”说法太绝对。D 错误：Meta 分析是定量合成，说它“定性合成”自相矛盾。记忆要点：系统评价是“全过程”（选题、检索、筛选、评价、合成），Meta 分析只是其中可能用到的一种“定量合成方法”，有系统评价不一定有 Meta 分析。",
+    "mnemonic": "系统评价是菜谱全流程，Meta 分析只是其中一道“定量大锅烩”。",
+    "pitfall": "见到“一定要定量”就警惕：系统评价可以只做定性分析。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-096",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0330"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "下列关于系统评价和传统文献综述的共同点的描述,正确的有( )",
+    "options": [
+      "A.两者都可为某一领域或专业提供大量的新知识和新信息",
+      "B.两者都便于读者能在较短时间内了解某一专题的研究概况和发展方向",
+      "C.两者都属于回顾性、观察性研究和评价",
+      "D.两者都可以避免系统偏倚和随机错误",
+      "E.两者都不要求定期根据新的试验结果更新"
+    ],
+    "originalAnswer": "ABC",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "A 正确：两者都能为某一领域提供大量新知识和信息。B 正确：两者都能让读者在短时间内了解某专题的研究概况与发展方向。C 正确：两者都属于回顾性、观察性的研究和评价（都是对已有文献的总结）。D 错误：只有系统评价通过规范方法减少偏倚和随机误差，传统综述不能避免系统偏倚。E 错误：传统综述不要求定期更新，但系统评价要求定期根据新的研究结果更新，因此“两者都不要求”不成立。",
+    "mnemonic": "共同点：供信息、省时间、都回顾；不同点：减偏倚、要更新。",
+    "pitfall": "E 项是陷阱，只对传统综述成立，对系统评价不成立。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-097",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0333"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "下列关于系统评价的描述,正确的有( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "ABDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "A 正确：系统评价有明确、可重复的检索策略。B 正确：原始文献的纳入排除有事先制定的标准。D 正确：对纳入文献有严格的质量评价方法。E 正确：系统评价通常集中回答某一个具体的临床问题。C 错误：系统评价要求定期更新，“不要求定时更新”是传统综述的特征。",
+    "mnemonic": "系统评价四特征：检索清楚、选文有标准、评价严格、问题集中，并且要更新。",
+    "pitfall": "“不要求定时更新”是传统综述的特征，凡在系统评价题里出现都是错项。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-098",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0336"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "下列描述中,哪些属于系统评价从方法学上的分类( )",
+    "options": [
+      "A.随机对照试验的系统评价",
+      "B.非随机对照试验的系统评价",
+      "C.观察性研究的系统评价",
+      "D.诊断试验的系统评价",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "按研究类型（方法学）划分，系统评价可分为 A 随机对照试验的系统评价、B 非随机对照试验（如队列研究、病例对照研究等干预性研究）的系统评价、C 观察性研究的系统评价、D 诊断试验（诊断准确性研究）的系统评价等，因此 A、B、C、D 均正确，E 错误。",
+    "mnemonic": "按研究类型分：随机、非随机、观察、诊断。",
+    "pitfall": "“以上描述均不正确”类选项在多选题中通常不是答案。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-099",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0339"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "系统评价的选题,应遵循哪些基本原则( )",
+    "options": [
+      "A.实用性",
+      "B.必要性",
+      "C.科学性",
+      "D.创新性",
+      "E.可行性"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价选题的基本原则包括：A 实用性（对临床实践或决策有实际意义）、B 必要性（临床需要，且尚无同类高质量系统评价或需要更新）、C 科学性（有科学依据，可行的方法学支撑）、D 创新性（填补空白或更新结论）、E 可行性（有足够的研究、时间和资源可完成）。五项都是选题时应遵循的原则。",
+    "mnemonic": "选题五原则：实用、必要、科学、创新、可行。",
+    "pitfall": "系统评价选题原则是“全都要”，不要漏选。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-100",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0342"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "系统评价在确立题目时,应围绕研究问题明确哪些要素( )",
+    "options": [
+      "A.研究对象的类型(P)",
+      "B.研究的干预措施和对照的措施(I、C)",
+      "C.研究的结局指标(O)",
+      "D.研究的类型(S)",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价确立题目时应围绕研究问题明确 PICOS 要素：A 研究对象的类型（P，Patient/Population）、B 干预措施与对照措施（I/C，Intervention/Comparison）、C 结局指标（O，Outcome）、D 研究类型（S，Study design）。四项都是必须明确的要素，E 错误。",
+    "mnemonic": "立题先写 PICOS：谁、做什么比什么、看什么结果、要哪类研究。",
+    "pitfall": "PICOS 中 S 代表研究设计类型（Study design），不要漏掉。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-101",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0345"
+    ],
+    "section": "课程章节测试 8.4",
+    "chapter": "循证医学总论",
+    "type": "多选",
+    "stem": "对文献质量的严格评价应包括哪些方面( )",
+    "options": [
+      "A.内部真实性",
+      "B.外部真实性",
+      "C.临床适用性",
+      "D.统计学方法",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABC\n注:本章第 8 题在原截图中仅显示 A—D 四个选项,E 选项被界面遮挡;正确选项为 C,理由见第三部分“易错点”。",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "本题为 8.4 第 14 题，原卷答案后面附带了一条关于“本章第 8 题（docx-p0327）原文仅显示 A—D 四个选项”的说明，该说明针对的是 ebm-095 而非本题，本题五个选项完整。",
+    "explanation": "对文献质量的严格评价包括 A 内部真实性（方法学是否可靠，有无偏倚）、B 外部真实性（结果能否外推到研究对象以外的人群）、C 临床适用性（结果能否用于自己的患者和实际情况），因此 A、B、C 正确。D“统计学方法”只是评价内部真实性时查看的一个具体环节，不与前三项并列；E 错误。",
+    "mnemonic": "评文献：内部真、外部真、用得上。",
+    "pitfall": "统计学方法属于内部真实性的一部分，不是独立的一大方面。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-102",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0350"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "Meta 分析最常采用什么来展示其统计分析的结果( )",
+    "options": [
+      "A.漏斗图",
+      "B.森林图",
+      "C.点状图",
+      "D.锥形图",
+      "E.条形图"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta 分析最常用来展示统计分析结果的图形是 B 森林图：它列出每个研究的效应量及置信区间（方块和横线）以及合并效应量（菱形），一目了然。A 漏斗图用于检测发表偏倚，不是展示合并结果的主要图形；C 点状图、D 锥形图不是 Meta 分析的常用图形；E 条形图多用于描述性统计。",
+    "mnemonic": "森林图看结果，漏斗图看偏倚。",
+    "pitfall": "漏斗图是查偏倚的，森林图才是展示结果的。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-103",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0353"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "如果漏斗图呈明显的不对称,说明( )",
+    "options": [
+      "A.统计学检验效能不够",
+      "B.各个独立研究的同质性差",
+      "C.合并效应值没有统计学意义",
+      "D.可能存在偏倚",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "漏斗图以单个研究的效应量为横坐标、样本量（或标准误）为精度作图。没有偏倚时，图形呈对称倒漏斗；若明显不对称，最可能的解释是 D 存在偏倚，尤其是发表偏倚（小样本阴性结果未发表），也可能是小样本低质量研究导致效应夸大、语言偏倚等。A 检验效能不够、B 同质性差、C 合并效应无统计学意义都不是漏斗图不对称所说明的问题。",
+    "mnemonic": "漏斗歪了，先想偏倚。",
+    "pitfall": "漏斗图不对称 ≠ 异质性大，异质性要看 Q 检验和 I²。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-104",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0356"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "下列哪项不是 Meta 分析的类型( )",
+    "options": [
+      "A.常规 Meta 分析",
+      "B.网状 Meta 分析",
+      "C.累积 Meta 分析",
+      "D.质性 Meta 分析",
+      "E.单组率 Meta 分析"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "常见的 Meta 分析类型包括 A 常规 Meta 分析、B 网状 Meta 分析（间接比较多种干预）、C 累积 Meta 分析（按时间顺序累积）、E 单组率 Meta 分析（合并发生率等），因此 D“质性 Meta 分析”不是 Meta 分析的类型——质性研究只能做定性的“Meta 整合（meta-synthesis）”，不能做定量 Meta 分析。",
+    "mnemonic": "Meta 分析四类型：常规、网状、累积、单组率。",
+    "pitfall": "质性研究不能做 Meta 分析，只能做 Meta 整合。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-105",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0359"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "Meta 分析最核心的特点是( )",
+    "options": [
+      "A.全面收集文献",
+      "B.定性分析为主",
+      "C.提高统计效能",
+      "D.系统、透明、可重复",
+      "E.依赖专家意见"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta 分析最核心的特点是 C 提高统计效能：它把多个样本量较小、结果不稳定的研究合并，增加总样本量，使效应估计更精确，更容易发现真实存在的差异。A 全面收集文献是系统评价检索阶段的要求，不是 Meta 分析本身的核心；B 定性分析为主与 Meta 分析“定量合成”的本质相反；D 系统、透明、可重复是系统评价的方法学特征；E 依赖专家意见与 Meta 分析基于数据的性质不符。",
+    "mnemonic": "小研究凑成大样本，效能上去了，估计更准了。",
+    "pitfall": "D 项说的是系统评价的特点，不要和 Meta 分析的核心混淆。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-106",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0362"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "当相对危险度 RR<1 时,表示( )",
+    "options": [
+      "A.两组无差异",
+      "B.暴露因素或干预措施增加结局的风险性",
+      "C.暴露因素或干预措施降低结局的风险性",
+      "D.此次随机对照研究结果无临床意义",
+      "E.两组有差异"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "RR（相对危险度）是干预组结局发生率与对照组结局发生率之比。RR<1 表示干预组发生该结局的风险低于对照组，即暴露或干预降低结局风险（C）；RR>1 表示增加风险（B）；RR=1 表示两组无差异（A）。注意：只有当 RR 的置信区间不包含 1 时差异才有统计学意义；若结局是“治愈、有效”等有益结局，RR<1 则表示疗效较差，需结合结局方向理解。E“两组有差异”只说明方向，不如 C 具体。",
+    "mnemonic": "RR 小于 1 降风险，大于 1 升风险，等于 1 无差别。",
+    "pitfall": "RR<1 不等于“无临床意义”，它表示风险降低，是否有统计学意义还要看置信区间。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-107",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0365"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "下列哪项不是 Meta 分析的统计步骤( )",
+    "options": [
+      "A.异质性检验",
+      "B.合并效应量",
+      "C.绘制森林图",
+      "D.实验设计",
+      "E.敏感性分析"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta 分析的统计步骤一般包括：A 异质性检验（判断能否合并、选择固定或随机效应模型）、B 合并效应量（加权计算总效应及置信区间）、C 绘制森林图（展示结果）、E 敏感性分析（检验结论稳健性）等。D 实验设计是原始研究阶段的工作，不是 Meta 分析的统计步骤。",
+    "mnemonic": "Meta 统计四步：查异质、算合并、画森林、做敏感。",
+    "pitfall": "实验设计属于原始研究，与二次研究无关。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-108",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0368"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "单选",
+    "stem": "意向性分析是为了减少( )",
+    "options": [
+      "A.选择偏倚",
+      "B.失访偏倚",
+      "C.测量偏倚",
+      "D.实施偏倚",
+      "E.发表偏倚"
+    ],
+    "originalAnswer": "B",
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "意向性分析（ITT）是指无论研究对象是否依从分配、是否完成随访，都按最初随机分组的情况进行分析。它保留了随机分组的均衡性，主要用于减少因失访、退出或更换处理造成的 B 失访偏倚（以及破坏随机化带来的偏倚）。A 选择偏倚主要通过随机化和隐藏分组控制；C 测量偏倚靠盲法控制；D 实施偏倚靠标准化干预和盲法控制；E 发表偏倚靠检索策略、漏斗图等控制。",
+    "mnemonic": "ITT：分到哪组算哪组，失访也不丢。",
+    "pitfall": "ITT 解决的是“人丢了/换了组”的问题，所以对应失访偏倚。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-109",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0371"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "连续资料的效应指标包括( )",
+    "options": [
+      "A.WDM",
+      "B.OR",
+      "C.SMD",
+      "D.RR",
+      "E.ARR"
+    ],
+    "originalAnswer": "AC",
+    "verifiedAnswer": [
+      "A",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "连续型资料（如血压、血糖等均数比较）的效应指标有 A WMD（加权均数差，Weighted Mean Difference；注：原卷选项误拼为“WDM”）和 C SMD（标准化均数差，用于测量单位不同或量纲不同的均数比较）。B OR（比值比）、D RR（相对危险度）、E ARR（绝对危险度减少）都是分类资料（二分类结局，如有效/无效）的效应指标，不适用于连续资料。",
+    "mnemonic": "连续看均差（WMD、SMD），分类看 OR、RR、ARR。",
+    "pitfall": "OR、RR 只用于二分类结局，均数比较不能选它们。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-110",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0374"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "下列哪些是发表偏倚的来源( )",
+    "options": [
+      "A.作者不投稿阴性结果",
+      "B.杂志拒稿阴性结果",
+      "C.语言偏倚",
+      "D.检索不全面",
+      "E.所有以上"
+    ],
+    "originalAnswer": "ABCDE",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "原卷答案 ABCDE。其中 D“检索不全面”严格来说属于检索偏倚（可查全性）的范畴，但在本题语境下与发表偏倚共同导致漏掉阴性研究，按课程口径全选。",
+    "explanation": "发表偏倚是指有统计学显著性（阳性）的结果比阴性结果更容易被发表，导致系统评价高估效应。其来源包括 A 作者不投稿阴性结果、B 杂志拒登阴性结果、C 语言偏倚（只检索到某些语种的文献）、D 检索不全面（未检索灰色文献、未注册的试验），因此 E“所有以上”也正确，五项全选。",
+    "mnemonic": "阳性易发表、阴性被藏起来，这就是发表偏倚。",
+    "pitfall": "“所有以上”选项在多选题中若其余选项都正确，也要一并选上。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-111",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0377"
+    ],
+    "section": "课程章节测试 9.4",
+    "chapter": "系统评价与Meta分析",
+    "type": "多选",
+    "stem": "下列哪些是 Meta 分析中敏感性分析的方法( )",
+    "options": [
+      "A.更换统计模型",
+      "B.剔除低质量研究",
+      "C.改变纳入标准",
+      "D.所有以上",
+      "E.仅 A 和 B"
+    ],
+    "originalAnswer": "ABCD",
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "敏感性分析是检验 Meta 分析合并结果是否稳健的方法，常用手段有 A 更换统计模型（固定效应 ↔ 随机效应）、B 剔除低质量研究后重新合并、C 改变纳入标准（如排除某些研究、不同定义）后重新分析等。因此 D“所有以上”也正确，答案为 A、B、C、D；E“仅 A 和 B”漏掉了 C。",
+    "mnemonic": "敏感性分析：换模型、剔低质、改标准，看结果稳不稳。",
+    "pitfall": "既然 A、B、C 都对，就应选“所有以上”，而不是“仅 A 和 B”。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-112",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0381"
+    ],
+    "section": "课程章节测试 11.2",
+    "chapter": "证据分级与检索",
+    "type": "多选",
+    "stem": "以下提高了循证医学证据的质量的是( )",
+    "options": [
+      "A.RCT 报告标准",
+      "B.动物试验伦理制度",
+      "C.临床试验注册制度",
+      "D.系统综述的报告标准和注册制度",
+      "E.Meta 分析的报告标准和注册制度"
+    ],
+    "originalAnswer": "ACDE",
+    "verifiedAnswer": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "提高循证医学证据质量的措施包括规范原始研究报告和二次研究报告、并让研究公开透明：A RCT 报告标准（如 CONSORT）规范原始研究；C 临床试验注册制度减少选择性报告和发表偏倚；D 系统综述的报告标准（如 PRISMA）和注册制度（如 PROSPERO）；E Meta 分析的报告标准和注册制度。B 动物试验伦理制度规范的是动物实验的伦理，与提高临床证据质量无直接关系。",
+    "mnemonic": "报告标准（CONSORT、PRISMA）+ 注册制度 = 证据更透明、更可靠。",
+    "pitfall": "“动物试验伦理”与临床证据质量无关，是干扰项。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-113",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0384"
+    ],
+    "section": "课程章节测试 11.2",
+    "chapter": "证据分级与检索",
+    "type": "单选",
+    "stem": "所有的医疗卫生领域的决策都受到 3 个因素的影响:资源,资源分配中的价值取向和( )",
+    "options": [
+      "A.经验",
+      "B.数据",
+      "C.证据",
+      "D.效果",
+      "E.结果"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学的创始人 Sackett 等指出：任何医疗卫生决策都受三个因素影响——可得资源、资源分配中的价值取向以及 C 最佳研究证据（证据）。循证医学就是“慎重、准确、明智地应用当前所能获得的最佳研究证据，结合临床医生的个人专业技能和多年临床经验，考虑患者的价值和愿望，制定出治疗措施”。A 经验、B 数据、D 效果、E 结果都不属于这三要素之一。",
+    "mnemonic": "决策三因素：资源、价值取向、证据。",
+    "pitfall": "“经验”属于循证临床实践的三要素（证据、经验、患者意愿），不要与“决策三因素”混淆。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-114",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0387"
+    ],
+    "section": "课程章节测试 11.2",
+    "chapter": "证据分级与检索",
+    "type": "单选",
+    "stem": "下面哪一项属于原始研究证据( )",
+    "options": [
+      "A.临床实践指南",
+      "B.多项 RCT 及其他干预性研究的系统评价",
+      "C.多中心临床药物随机对照试验报告",
+      "D.文献回顾",
+      "E.Meta 分析报告"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "原始研究证据是指研究者直接在研究对象身上收集资料、进行统计分析后撰写的研究报告。C 多中心临床药物随机对照试验报告属于原始研究证据。A 临床实践指南、B 系统评价、D 文献回顾、E Meta 分析报告都是对多个已有研究进行二次综合得到的“二次研究证据”。",
+    "mnemonic": "自己收集数据 = 原始研究；总结别人的研究 = 二次研究。",
+    "pitfall": "RCT 是原始研究，多个 RCT 的系统评价/Meta 分析则是二次研究。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-115",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0390"
+    ],
+    "section": "课程章节测试 11.2",
+    "chapter": "证据分级与检索",
+    "type": "单选",
+    "stem": "下列关于循证护理领域证据的特征描述错误的是( )",
+    "options": [
+      "A.证据具有等级性",
+      "B.证据的等级系统包括证据的质量等级和推荐等级",
+      "C.循证护理领域证据是独特、单一的",
+      "D.随机对照试验提供的证据最能科学地反应干预效果的实证",
+      "E.护理研究对象和内容的复杂性决定了研究类型的多样性"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本题要选出“错误”的描述。C 错误：循证护理领域的证据具有来源多样、研究类型多样的特点，并非“独特、单一”，护理研究对象的复杂性决定了证据的多样性，所以 C 的说法不成立。A 正确：证据具有等级性；B 正确：证据等级系统包括证据质量等级和推荐等级；D 正确：随机对照试验能较好控制偏倚，最能科学反映干预效果；E 正确：护理研究对象和内容的复杂性决定了研究类型的多样性。",
+    "mnemonic": "证据有等级、分质量与推荐；护理证据多样不单一。",
+    "pitfall": "审题看清“错误的是”，本题答案说证据“单一”，明显与护理研究复杂性矛盾。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-116",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0394"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "指南工作组成员的组成可有( )",
+    "options": [
+      "A.医疗护理提供者",
+      "B.所研究领域的临床专家",
+      "C.患者",
+      "D.方法学专家",
+      "E.以上均可"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "制定临床实践指南时，指南工作组的成员应当是多学科的，可以包括 A 医疗护理提供者、B 所研究领域的临床专家、C 患者（体现患者价值观和意愿）、D 方法学专家（保证指南制定方法严谨），因此 E“以上均可”为正确答案。",
+    "mnemonic": "指南组：临床 + 护理 + 方法学 + 患者。",
+    "pitfall": "多学科参与是指南制定的基本原则，成员越全面越好。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-117",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0397"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "关于成立指南工作组时应遵循原则的描述,不正确的是( )",
+    "options": [
+      "A.多学科性",
+      "B.方法学家参与的重要性",
+      "C.考虑患者的价值观意愿",
+      "D.考虑潜在的利益冲突",
+      "E.仅需考虑经济效益"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本题要选出“不正确”的描述。E“仅需考虑经济效益”错误：指南工作组要考虑经济效益，但绝不是“仅需”，还必须遵循 A 多学科性、B 方法学家的参与、C 考虑患者的价值观和意愿、D 考虑潜在的利益冲突等原则。",
+    "mnemonic": "成立指南组：多学科、有方法学家、想着患者、防利益冲突。",
+    "pitfall": "“仅需”是绝对化表述，通常就是错误选项。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-118",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0400"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "下列关于指南应遵循原则的描述,正确的是( )",
+    "options": [
+      "A.应基于当前可获得的系统评价",
+      "B.应该多学科共同协作",
+      "C.考虑患者的价值观",
+      "D.应及时更新",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "临床实践指南制定应遵循的原则包括 A 基于当前可获得的系统评价等最佳证据、B 多学科共同协作、C 考虑患者的价值观和意愿、D 及时根据新证据更新，四项都正确，所以选 E“以上描述均正确”。",
+    "mnemonic": "指南四原则：最佳证据、多学科、患者价值观、及时更新。",
+    "pitfall": "四项都正确时别忘了选“以上均正确”。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-119",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0403"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "下列证据等级最强的是( )",
+    "options": [
+      "A.专家意见",
+      "B.传统治疗护理标准",
+      "C.临床经验",
+      "D.循证临床实践指南",
+      "E.案例分析"
+    ],
+    "originalAnswer": "D",
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "在循证医学的证据等级中，基于系统评价制定、方法规范的循证临床实践指南位于证据等级的最高层，因此 D 正确。A 专家意见、B 传统治疗护理标准、C 临床经验、E 案例分析都属于证据等级较低的证据。",
+    "mnemonic": "证据由低到高：经验、专家意见 < 个案 < 单个研究 < 系统评价 < 循证指南（就推荐强度而言）。",
+    "pitfall": "注意本题是在“给出的选项中”比较，传统做法和经验永远排在循证证据之后。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "id": "ebm-120",
+    "sources": [
+      "docx"
+    ],
+    "pdfPage": null,
+    "rawIds": [
+      "docx-p0409"
+    ],
+    "section": "课程章节测试 12.2",
+    "chapter": "临床实践指南与循证护理",
+    "type": "单选",
+    "stem": "下列描述中,不属于系统评价的特征的是( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "C",
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本题要选出“不属于”系统评价特征的选项。C“不要求定时更新”是传统综述的特征；系统评价因新的研究证据不断出现，需要定期更新，因此 C 不属于系统评价的特征。A 有明确的检索策略、B 原始文献的选择有明确的选择标准、D 有严格的评价方法、E 常集中于某一临床问题都是系统评价的特征。",
+    "mnemonic": "系统评价要定期更新，“不要求更新”就是它的反义词。",
+    "pitfall": "本题是否定式提问，答案要选与系统评价相反的描述。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  }
+]

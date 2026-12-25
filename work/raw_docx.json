@@ -1,0 +1,2659 @@
+[
+  {
+    "rawId": "docx-p0005",
+    "source": "docx",
+    "docxIndex": 5,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 1,
+    "stem": "循证医学的基础可以概括为五个方面:素质良好的临床医生、最佳研究证据、临床流行病学基本方法和知识、患者的参与和协作和必要的医疗环境和条件。",
+    "options": [],
+    "originalAnswer": "素质良好的临床医生；最佳研究证据；临床流行病学基本方法和知识；患者的参与和协作；必要的医疗环境和条件",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0006",
+    "source": "docx",
+    "docxIndex": 6,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 2,
+    "stem": "循证医学要求的样本量比较大。",
+    "options": [],
+    "originalAnswer": "大",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0007",
+    "source": "docx",
+    "docxIndex": 7,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 3,
+    "stem": "循证医学与传统医学不同,它以结局终点指标为主要观察指标,如病死率等,而传统医学以疗效为指标,如症状的改善等。",
+    "options": [],
+    "originalAnswer": "结局终点；疗效",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0008",
+    "source": "docx",
+    "docxIndex": 8,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 4,
+    "stem": "循证医学研究的临床问题常常来源于诊断、治疗、预防、转归、病因、副作用等临床实践的各个方面。",
+    "options": [],
+    "originalAnswer": "诊断；治疗；预防；转归；病因；副作用",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0009",
+    "source": "docx",
+    "docxIndex": 9,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 5,
+    "stem": "临床研究按照其科学性和可靠程度,其质量从高到低大体可以分为四级。",
+    "options": [],
+    "originalAnswer": "四",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0010",
+    "source": "docx",
+    "docxIndex": 10,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 6,
+    "stem": "Meta 分析中偏倚的测量包括:敏感性分析、漏斗图和失效安全系数。",
+    "options": [],
+    "originalAnswer": "敏感性分析；漏斗图；失效安全系数",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0011",
+    "source": "docx",
+    "docxIndex": 11,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 7,
+    "stem": "Meta 分析常用的统计模型有:固定效应模型和随机效应模型。",
+    "options": [],
+    "originalAnswer": "固定效应模型；随机效应模型",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0013",
+    "source": "docx",
+    "docxIndex": 13,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "下列哪项不属于循证医学的基础( )",
+    "options": [
+      "A.素质良好的护士",
+      "B.最佳研究证据",
+      "C.临床流行病学的基本知识和方法",
+      "D.患者的参与和协作",
+      "E.必要的医疗环境和条件"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0016",
+    "source": "docx",
+    "docxIndex": 16,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "循证医学的证据来源不可是( )",
+    "options": [
+      "A.专著",
+      "B.科技期刊",
+      "C.与证据有关的数据库",
+      "D.医生口述资料",
+      "E.电子出版物"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0019",
+    "source": "docx",
+    "docxIndex": 19,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "临床研究的证据按照其质量可以分为四级,其中第二级是指( )",
+    "options": [
+      "A.多个质量可靠的随机对照试验",
+      "B.单个的大样本随机对照试验",
+      "C.设计很好的病例对照研究",
+      "D.设计很好的队列研究",
+      "E.专家意见"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0022",
+    "source": "docx",
+    "docxIndex": 22,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "循证医学对于证据是否为最佳的严格评价包括三个层次,以下哪个是错误的( )",
+    "options": [
+      "A.评价证据的真实性",
+      "B.评价证据的可靠性",
+      "C.评价证据的时效性",
+      "D.评价证据对于临床医疗实践是否具有重要价值",
+      "E.分析是否能适用于所面临的临床问题"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0025",
+    "source": "docx",
+    "docxIndex": 25,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "对内在真实性的评价不需要考虑的因素有( )",
+    "options": [
+      "A.科研设计是否真实",
+      "B.诊断标准和纳入排除标准是否设计适当",
+      "C.研究结果的观测方法和指标是否正确",
+      "D.研究对象依从性是否良好",
+      "E.研究结果是否具有普遍性"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0028",
+    "source": "docx",
+    "docxIndex": 28,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "下列哪项不符合系统评价的特征( )",
+    "options": [
+      "A.针对一个集中的临床问题",
+      "B.资料来源没有固定的方法、可能存在偏倚",
+      "C.在批判评价基础上收集证据",
+      "D.多是定量的综合",
+      "E.推论多建立在证据基础上"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0031",
+    "source": "docx",
+    "docxIndex": 31,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "下列哪些不是传统综述的特点( )",
+    "options": [
+      "A.涉及问题的面比较广",
+      "B.资料的选择是非特异的,可能存在偏倚",
+      "C.没有固定的评估方法",
+      "D.多是定量的综合",
+      "E.推论有时建立在证据的基础上"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0034",
+    "source": "docx",
+    "docxIndex": 34,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "Meta 分析不容易出现的偏倚有( )",
+    "options": [
+      "A.发表偏倚",
+      "B.文献库偏倚",
+      "C.纳入标准偏倚",
+      "D.失访偏倚",
+      "E.筛选者偏倚"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0037",
+    "source": "docx",
+    "docxIndex": 37,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 9,
+    "stem": "Meta 分析属于( )",
+    "options": [
+      "A.观察性研究",
+      "B.理论性研究",
+      "C.实验性研究",
+      "D.分析性研究",
+      "E.数学模型研究"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0040",
+    "source": "docx",
+    "docxIndex": 40,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 10,
+    "stem": "循证医学就是( )",
+    "options": [
+      "A.系统评价",
+      "B.Meta 分析",
+      "C.临床流行病学",
+      "D.查找证据的医学",
+      "E.最佳证据、临床经验和病人价值的有机结合"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0043",
+    "source": "docx",
+    "docxIndex": 43,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 11,
+    "stem": "循证医学实践的核心是( )",
+    "options": [
+      "A.素质良好的临床医生",
+      "B.最佳的研究证据",
+      "C.临床流行病学基本方法和知识",
+      "D.患者的参与和合作",
+      "E.必要的医疗环境和条件"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0046",
+    "source": "docx",
+    "docxIndex": 46,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 12,
+    "stem": "循证医学所收集的证据中,质量最佳者为( )",
+    "options": [
+      "A.单个的大样本随机对照试验",
+      "B.队列研究",
+      "C.病例对照研究",
+      "D.基于多个质量可靠的大样本随机对照试验所做的系统评价",
+      "E.专家意见"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0049",
+    "source": "docx",
+    "docxIndex": 49,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 13,
+    "stem": "Meta 分析在合并各个独立研究结果前应进行( )",
+    "options": [
+      "A.相关性检验",
+      "B.异质性检验",
+      "C.回归分析",
+      "D.图示研究",
+      "E.标准化"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0052",
+    "source": "docx",
+    "docxIndex": 52,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 14,
+    "stem": "异质性检验的目的是( )",
+    "options": [
+      "A.评价研究结果的不一致性",
+      "B.检查各个独立研究的结果是否具有一致性(可合并性)",
+      "C.评价一定假设条件下所获效应合并值的稳定性",
+      "D.增加统计学检验效能",
+      "E.计算假如能使研究结论逆转所需的阴性结果的报告数"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0055",
+    "source": "docx",
+    "docxIndex": 55,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 15,
+    "stem": "发表偏倚是指( )",
+    "options": [
+      "A.有“统计学意义”的研究结果较“无统计学意义”和无效的研究结果被报告和发表的可能性更大",
+      "B.世界上几个主要的医学文献检索库绝大部分来自发达国家,发展中国家比例很小",
+      "C.研究者往往根据需要自定一个纳入标准来决定某些研究的纳入与否",
+      "D.研究结果的筛选过程中筛选者主观意愿的影响而引入的偏倚",
+      "E.只检索了某种语言的文献资料"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0058",
+    "source": "docx",
+    "docxIndex": 58,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 16,
+    "stem": "失效安全数主要用来估计( )",
+    "options": [
+      "A.文献库偏倚",
+      "B.发表偏倚",
+      "C.纳入标准偏倚",
+      "D.筛选者偏倚",
+      "E.英语偏倚"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0061",
+    "source": "docx",
+    "docxIndex": 61,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 17,
+    "stem": "失效安全数越大,说明( )",
+    "options": [
+      "A.Meta 分析的各个独立研究的同质性越好",
+      "B.Meta 分析的各个独立研究的同质性越差",
+      "C.Meta 分析的结果越稳定,结论被推翻的可能性越小",
+      "D.Meta 分析的结果越不稳定,结论被推翻的可能性越大",
+      "E.Meta 分析的结果可靠性越差"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0064",
+    "source": "docx",
+    "docxIndex": 64,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 18,
+    "stem": "如果漏斗图呈明显的不对称,说明( )",
+    "options": [
+      "A.Meta 分析统计学检验效能不够",
+      "B.Meta 分析的各个独立研究的同质性差",
+      "C.Meta 分析的合并效应值没有统计学意义",
+      "D.Meta 分析可能存在偏倚",
+      "E.Meta 分析的结果更为可靠"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0067",
+    "source": "docx",
+    "docxIndex": 67,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 19,
+    "stem": "Meta 分析过程中,主要的统计内容包括( )",
+    "options": [
+      "A.对各独立研究结果进行异质性检验,并根据检验结果选择适当的模型加权合并各研究的统计量",
+      "B.对各独立研究结果进行异质性检验和计算失效安全数",
+      "C.计算各独立研究的效应大小后按 Menthal-Haenszel 法进行合并分析",
+      "D.计算各独立研究的效应大小和合并后的综合效应",
+      "E.对各独立研究结果进行异质性检验和 Menthal-Haenszel 分层分析"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0070",
+    "source": "docx",
+    "docxIndex": 70,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 20,
+    "stem": "Meta 分析中敏感性分析主要用于( )",
+    "options": [
+      "A.控制偏倚",
+      "B.检查偏倚",
+      "C.评价偏倚的大小",
+      "D.计算偏倚的大小",
+      "E.校正偏倚"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0073",
+    "source": "docx",
+    "docxIndex": 73,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 21,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.循证医学实践得到的最佳证据在用于具体病人的时候具有特殊性,必须因人而异",
+      "B.循证医学实践将为临床决策提供依据,因此唯一强调的是证据",
+      "C.循证医学不等于 Meta 分析",
+      "D.循证医学实践不一定会降低医疗费用",
+      "E.循证医学实践得到的证据并非一成不变"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0077",
+    "source": "docx",
+    "docxIndex": 77,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 22,
+    "stem": "下列说法正确的是( )",
+    "options": [
+      "A.循证医学实践的第一步是全面收集证据",
+      "B.循证医学的核心是医师的良好技能",
+      "C.循证医学强调的是科学证据及其质量,因此医师的经验可以忽略",
+      "D.循证医学注重后效评价,止于至善",
+      "E.循证医学不能解决所有的临床问题"
+    ],
+    "originalAnswer": "DE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0080",
+    "source": "docx",
+    "docxIndex": 80,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 23,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.循证医学不否定医师个人经验,但绝不盲从经验",
+      "B.循证医学实践可以解决所有的临床问题",
+      "C.只要掌握了系统评价过程,也就掌握了循证医学实践的全部",
+      "D.实施循证医学意味着医生要结合当前最好的研究证据、临床经验和病人的意见",
+      "E.当高质量的研究证据不存在时,前人或个人的实践经验可能是目前最好的证据"
+    ],
+    "originalAnswer": "BC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0083",
+    "source": "docx",
+    "docxIndex": 83,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 24,
+    "stem": "循证医学发展的背景包括( )",
+    "options": [
+      "A.按传统方法解决临床问题有一定局限",
+      "B.繁忙的临床工作与知识的快速更新和扩容形成的尖锐矛盾",
+      "C.日益尖锐的卫生经济学问题对平衡价格/效益的依据提出了更严格的要求",
+      "D.临床治疗由单纯的症状控制转向对治疗转归与质量的重视",
+      "E.市场经济的冲击,使一些医生因追求商业利益而热衷于可能没有验证也没有结果的治疗"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0086",
+    "source": "docx",
+    "docxIndex": 86,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 25,
+    "stem": "Meta 分析的目的是( )",
+    "options": [
+      "A.增加检验效能",
+      "B.定量估计研究效应的平均水平",
+      "C.评价研究结果的不一致性",
+      "D.寻找新的假说和研究思路",
+      "E.估计偏倚大小"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0089",
+    "source": "docx",
+    "docxIndex": 89,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 26,
+    "stem": "进行 Meta 分析时,如果纳入和排除标准制定过严,那么( )",
+    "options": [
+      "A.各独立研究的同质性很好",
+      "B.符合要求的文献很多",
+      "C.可能会失去增加统计学功效、定量估计研究效应平均水平的意义",
+      "D.降低了 Meta 分析结果的可靠性和有效性",
+      "E.没有影响"
+    ],
+    "originalAnswer": "AC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0092",
+    "source": "docx",
+    "docxIndex": 92,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 27,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.Meta 分析是一种观察性研究",
+      "B.Meta 分析能排除原始研究中的偏倚",
+      "C.Meta 分析的目的是比较和综合多个同类研究的结果",
+      "D.针对随机对照试验所做的 Meta 分析结论更为可靠",
+      "E.Meta 分析结果的真实性与各个独立研究质量没有关系"
+    ],
+    "originalAnswer": "BE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0095",
+    "source": "docx",
+    "docxIndex": 95,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 28,
+    "stem": "下列说法正确的是( )",
+    "options": [
+      "A.Meta 分析是一种观察性研究",
+      "B.Meta 分析一般不对各独立研究中的每个观察对象的原始数据进行分析",
+      "C.报告 Meta 分析结果时,可不考虑研究背景和实际意义",
+      "D.Meta 分析的结论推广时应注意分析干预对象特征、干预场所、干预措施以及依从性等方面的差异",
+      "E.Meta 分析可能得不出明确的结论"
+    ],
+    "originalAnswer": "ABDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0099",
+    "source": "docx",
+    "docxIndex": 99,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 1,
+    "stem": "循证医学",
+    "options": [],
+    "originalAnswer": "即以证据为基础的医学,指在医疗决策中将最佳研究证据、临床经验与患者的意愿和价值观三者结合,慎重、准确、明智地确定患者的诊疗方案。其核心是最佳研究证据,基础是素质良好的临床医生、最佳研究证据、临床流行病学基本方法和知识、患者的参与和协作以及必要的医疗环境和条件。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0101",
+    "source": "docx",
+    "docxIndex": 101,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 2,
+    "stem": "Meta 分析",
+    "options": [],
+    "originalAnswer": "又称荟萃分析,是运用定量统计学方法,对多个目的相同、性质相近、互相独立的同类研究结果进行系统、客观的综合分析,以估计合并效应值、提高统计效能的一种研究方法,是系统评价中进行定量合成的重要手段。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0103",
+    "source": "docx",
+    "docxIndex": 103,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 3,
+    "stem": "真实性",
+    "options": [],
+    "originalAnswer": "指研究结果与真实情况的符合程度,即研究在设计、实施、分析和报告中避免系统误差(偏倚)的程度,分为内部真实性与外部真实性。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0105",
+    "source": "docx",
+    "docxIndex": 105,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 4,
+    "stem": "系统评价",
+    "options": [],
+    "originalAnswer": "一种全新的、全面的文献综述方法:针对某一具体临床问题,系统、全面地收集全世界所有已发表或未发表的研究,采用统一的严格标准筛选文献并评价其质量,必要时用 Meta 分析进行定量合成,得出综合可靠的结论,并随新证据出现定期更新。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0107",
+    "source": "docx",
+    "docxIndex": 107,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 5,
+    "stem": "发表偏倚",
+    "options": [],
+    "originalAnswer": "指研究者、杂志编辑等对有统计学意义(阳性、有效)的研究结果更倾向于投稿和发表,而阴性或无效结果不易被报告和发表所造成的偏倚。它是 Meta 分析中最常见的偏倚,可用漏斗图、失效安全系数识别与估计。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0109",
+    "source": "docx",
+    "docxIndex": 109,
+    "section": "三、名词解释",
+    "type": "名词解释",
+    "originalNumber": 6,
+    "stem": "内在真实性",
+    "options": [],
+    "originalAnswer": "又称内部真实性,指研究结果能否真实反映被研究对象(样本)的实际情况,即研究在对象选择、实施、测量、随访和分析各环节控制选择偏倚、实施偏倚、测量偏倚与失访偏倚的程度。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0112",
+    "source": "docx",
+    "docxIndex": 112,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 1,
+    "stem": "循证医学的基础是什么?",
+    "options": [],
+    "originalAnswer": "素质良好的临床医生;\n最佳研究证据;\n临床流行病学基本方法和知识;\n患者的参与和协作;\n必要的医疗环境和条件。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0118",
+    "source": "docx",
+    "docxIndex": 118,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 2,
+    "stem": "循证医学实践的目的是什么?",
+    "options": [],
+    "originalAnswer": "解决临床实际问题,提高医疗质量和效率;\n为患者提供更安全、有效、经济的诊疗措施;\n提高医务人员的临床决策能力与科研素质;\n促进卫生资源的合理配置与利用,控制医疗费用过快增长;\n推动医学知识更新与学科发展。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0124",
+    "source": "docx",
+    "docxIndex": 124,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 3,
+    "stem": "循证医学实践的基本步骤有哪些?",
+    "options": [],
+    "originalAnswer": "提出问题:将临床问题转化为可回答的结构化问题(PICO);\n检索证据:确定检索策略,全面检索相关文献;\n评价证据:严格评价证据的真实性、重要性和适用性;\n应用证据:结合患者具体情况、意愿与卫生资源作出决策;\n后效评价:评价应用效果,总结经验,持续改进(止于至善)。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0130",
+    "source": "docx",
+    "docxIndex": 130,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 4,
+    "stem": "证据的质量如何分级?",
+    "options": [],
+    "originalAnswer": "一级:多个质量可靠的大样本随机对照试验所作的系统评价/Meta 分析(含设计良好的 RCT);\n二级:单个大样本的随机对照试验;\n三级:设计良好的队列研究、病例对照研究或横断面研究等观察性研究;\n四级:专家意见、病例报告、临床经验、传统综述等。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0135",
+    "source": "docx",
+    "docxIndex": 135,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 5,
+    "stem": "循证医学如何评价证据是否最佳?",
+    "options": [],
+    "originalAnswer": "真实性(内部真实性):研究设计、对象选择、实施、测量与分析是否避免了各类偏倚;\n重要性(临床重要性):效应量大小、精确度(置信区间)及临床价值;\n适用性(外部真实性):研究人群与本地患者是否相似,干预措施是否可行、可及,利弊与费用是否可接受。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0139",
+    "source": "docx",
+    "docxIndex": 139,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 6,
+    "stem": "Meta 分析的目的什么?",
+    "options": [],
+    "originalAnswer": "提高统计效能(增大样本量,减少随机误差);\n定量估计多个研究效应的平均水平;\n评价各研究结果的不一致性(异质性),探索其来源;\n寻找新的假说与研究思路;\n识别与评价发表偏倚等偏倚。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0145",
+    "source": "docx",
+    "docxIndex": 145,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 7,
+    "stem": "进行 Meta 分析的指征是什么?",
+    "options": [],
+    "originalAnswer": "同一临床问题存在多个同类研究且结论不一致或存在争议;\n单个研究样本量小、检验效能不足,需要更精确的效应估计;\n各研究在研究对象、干预措施、结局指标和研究设计上具有临床与方法学同质性,具备可合并性;\n需要为指南制定、卫生决策提供更稳健的量化依据。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0150",
+    "source": "docx",
+    "docxIndex": 150,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 8,
+    "stem": "Meta 分析的基本步骤是什么?",
+    "options": [],
+    "originalAnswer": "提出问题,制定研究方案(含纳入排除标准);\n系统检索文献并筛选;\n对纳入文献进行质量评价;\n提取数据、整理资料;\n选择并计算效应量(OR、RR、WMD、SMD 等);\n异质性检验,选择固定或随机效应模型;\n合并效应量并进行假设检验,绘制森林图;\n偏倚分析(漏斗图、失效安全系数)与敏感性分析;\n解释结果、撰写报告(可参照 PRISMA)。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0160",
+    "source": "docx",
+    "docxIndex": 160,
+    "section": "四、简答题",
+    "type": "简答",
+    "originalNumber": 9,
+    "stem": "研究证据的来源有哪些?",
+    "options": [],
+    "originalAnswer": "原始研究证据:随机对照试验、队列研究、病例对照研究、横断面研究、病例报告、质性研究等;\n二次(整合)研究证据:系统评价、Meta 分析、证据总结、临床实践指南、卫生技术评估报告等;\n资源与平台:Cochrane Library、JBI、PubMed、CINAHL、Embase、CBM、CNKI 及各国指南网站等。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0165",
+    "source": "docx",
+    "docxIndex": 165,
+    "section": "五、论述题",
+    "type": "论述",
+    "originalNumber": 1,
+    "stem": "从发展的观点出发试说明循证医学的局限性。",
+    "options": [],
+    "originalAnswer": "证据本身不完整:阴性结果不易发表,存在发表偏倚;部分领域(外科、护理、罕见病)难以开展随机对照试验,证据缺乏。\n外部真实性受限:研究人群与具体患者在基因、依从性、合并症、医疗条件等方面存在差异,最佳证据用于个体时须因人而异。\n证据滞后:知识更新快,指南与系统评价存在更新周期,新证据不能即时进入实践;部分结论随后被推翻。\n过度依赖证据的风险:忽视临床经验与患者价值观,易滑向“照本宣科的烹调书医学”,也可能被商业利益左右研究导向。\n资源与条件限制:证据应用受卫生经济水平、机构设备、人员素质制约,成本-效果结论在资源不同地区不可简单照搬。\n方法学局限:Meta 分析受纳入研究质量制约,合并不同质研究可能产生“合并谬误”,统计结果不等于临床意义。\n因此循证医学并非万能,它强调证据、经验与患者价值三者结合,本身也处于不断发展和自我修正之中。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0173",
+    "source": "docx",
+    "docxIndex": 173,
+    "section": "五、论述题",
+    "type": "论述",
+    "originalNumber": 2,
+    "stem": "试述循证医学、临床流行病学和系统评价之间的联系和区别。",
+    "options": [],
+    "originalAnswer": "联系:三者均以临床问题为起点。临床流行病学为循证医学提供设计、测量与评价的方法学基础;系统评价是循证医学最核心的证据来源,是临床流行病学方法在文献综合中的具体运用;循证医学则为前两者提供应用目的与检验场,三者共同构成“提出问题—产生证据—应用证据”的链条。\n区别一(学科性质):临床流行病学是一门方法学学科,研究临床研究的设计、测量与评价规律;循证医学是一种临床实践理念与决策模式;系统评价是一种具体的研究方法与文献综合技术。\n区别二(研究对象):临床流行病学研究患者群体与临床研究本身;循证医学研究临床决策过程,对象是具体患者与决策者;系统评价研究已发表的原始研究。\n区别三(产出形式):临床流行病学产出研究设计与统计方法、原始研究结论;系统评价产出综合效应量与证据结论;循证医学产出临床决策、指南与卫生政策建议。\n区别四(评价特征):系统评价强调明确检索策略、严格质量评价、可重复与定期更新;循证医学强调三要素结合与后效评价;临床流行病学强调偏倚控制与因果推断。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0179",
+    "source": "docx",
+    "docxIndex": 179,
+    "section": "五、论述题",
+    "type": "论述",
+    "originalNumber": 3,
+    "stem": "试述循证医学与传统临床医学的区别。",
+    "options": [],
+    "originalAnswer": "证据来源:传统医学以教科书、专家意见和个人经验为主;循证医学以系统评价、随机对照试验等最佳研究证据为主。\n决策依据:传统医学以个人经验为主导;循证医学强调最佳证据、临床经验与患者意愿价值观三者的有机结合。\n观察指标:传统医学多以症状、化验等中间指标评价疗效;循证医学以病死率、并发症、生活质量、成本-效果等终点指标为主要观察指标。\n样本与设计:传统医学多为小样本、经验性观察;循证医学强调大样本、多中心、随机对照及严格的偏倚控制。\n评价与更新:传统医学对文献多为定性描述,缺乏统一评价标准;循证医学强调严格评价、定量综合与定期更新,结论并非一成不变。\n目的与效益:传统医学侧重缓解症状;循证医学兼顾远期结局、患者价值与卫生资源利用效率,但不必然降低医疗费用。\n两者并非对立:循证医学不否定经验,而是“不盲从经验”,是传统医学在方法学上的发展与完善。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0190",
+    "source": "docx",
+    "docxIndex": 190,
+    "section": "课程章节测试 4.3",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "下面关于循证护理问题的描述错误的是( )",
+    "options": [
+      "A.一个好的临床问题就是一个好的循证问题",
+      "B.找出患者所面临且护士所必须解决的问题是循证护理的中心环节",
+      "C.循证护理实践以解决患者存在的重要护理问题为核心",
+      "D.循证护理问题主要来源于临床实践",
+      "E.循证护理问题的提出是实施正确和有效文献检索的第一步"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0193",
+    "source": "docx",
+    "docxIndex": 193,
+    "section": "课程章节测试 4.3",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "经典的 PICOS 问题不包括下面哪个要素( )",
+    "options": [
+      "A.P:研究对象",
+      "B.I/E:干预类型或暴露类型",
+      "C.C:对照组或另外一种用于比较的干预措施应用",
+      "D.P:应用证据的专业人员",
+      "E.O:结局"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0196",
+    "source": "docx",
+    "docxIndex": 196,
+    "section": "课程章节测试 4.3",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下面选项中,属于循证护理基本要素的是( )",
+    "options": [
+      "A.证据",
+      "B.护理诊断",
+      "C.患者的躯体症状",
+      "D.护士的主观愿望",
+      "E.患者的需求"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0199",
+    "source": "docx",
+    "docxIndex": 199,
+    "section": "课程章节测试 4.3",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "以下哪一项不属于循证护理实践中常见的误区( )",
+    "options": [
+      "A.将循证护理等同于文献综述",
+      "B.将系统评价等同于传统综述",
+      "C.将循证护理等同于开展原始研究",
+      "D.将证据等同于 RCT 结果",
+      "E.将循证护理等同于护理质量管理"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0202",
+    "source": "docx",
+    "docxIndex": 202,
+    "section": "课程章节测试 4.3",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "循证护理问题结构化的常用工具是( )",
+    "options": [
+      "A.PICOS",
+      "B.SWOT",
+      "C.SMART",
+      "D.FAME",
+      "E.GRADE"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0205",
+    "source": "docx",
+    "docxIndex": 205,
+    "section": "课程章节测试 4.3",
+    "type": "多选",
+    "originalNumber": 6,
+    "stem": "下列属于循证护理实践步骤的有( )",
+    "options": [
+      "A.明确问题",
+      "B.系统的文献检索",
+      "C.严格评价证据",
+      "D.传播证据",
+      "E.评价证据应用后的效果"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0208",
+    "source": "docx",
+    "docxIndex": 208,
+    "section": "课程章节测试 4.3",
+    "type": "多选",
+    "originalNumber": 7,
+    "stem": "下列关于循证护理的叙述中,正确的是( )",
+    "options": [
+      "A.循证护理就是将文献综述后的结果应用于临床实践",
+      "B.系统评价与一般的传统评价不同",
+      "C.系统评价包括定性的系统评价和定量的系统评价",
+      "D.循证护理的证据并不仅限于 RCT 结果",
+      "E.循证护理就是系统评价"
+    ],
+    "originalAnswer": "BCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0211",
+    "source": "docx",
+    "docxIndex": 211,
+    "section": "课程章节测试 4.3",
+    "type": "多选",
+    "originalNumber": 8,
+    "stem": "JBI 循证卫生保健模式中,证据应用的环节包括( )",
+    "options": [
+      "A.情景分析",
+      "B.促进变革",
+      "C.评价效果",
+      "D.证据销售",
+      "E.过程评价"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0214",
+    "source": "docx",
+    "docxIndex": 214,
+    "section": "课程章节测试 4.3",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "循证护理的意义包括( )",
+    "options": [
+      "A.促进护理决策科学化",
+      "B.提高护理实践的有效性",
+      "C.节约卫生资源",
+      "D.推动护理专业化发展",
+      "E.替代护理研究"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0217",
+    "source": "docx",
+    "docxIndex": 217,
+    "section": "课程章节测试 4.3",
+    "type": "多选",
+    "originalNumber": 10,
+    "stem": "循证护理实践的步骤包括( )",
+    "options": [
+      "A.明确问题",
+      "B.检索证据",
+      "C.评价证据",
+      "D.应用证据",
+      "E.忽略患者意愿"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0221",
+    "source": "docx",
+    "docxIndex": 221,
+    "section": "课程章节测试 5.2",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "下面关于循证护理问题的描述错误的是( )",
+    "options": [
+      "A.一个好的临床问题就是一个好的循证问题",
+      "B.找出患者所面临且护士所必须解决的问题是循证护理的中心环节",
+      "C.循证护理实践以解决患者存在的重要护理问题为核心",
+      "D.循证护理问题主要来源于临床实践",
+      "E.循证护理问题的提出是实施正确和有效文献检索的第一步"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0224",
+    "source": "docx",
+    "docxIndex": 224,
+    "section": "课程章节测试 5.2",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "经典的 PICOS 问题不包括下面哪个要素( )",
+    "options": [
+      "A.P:研究对象",
+      "B.I/E:干预类型或暴露类型",
+      "C.C:对照组或另外一种用于比较的干预措施应用",
+      "D.P:应用证据的专业人员",
+      "E.O:结局"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0227",
+    "source": "docx",
+    "docxIndex": 227,
+    "section": "课程章节测试 5.2",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "在循证护理实践过程中,常根据 PICO 原则来构建一个可以回答的临床问题,其中 O 指的是( )",
+    "options": [
+      "A.研究对象/问题",
+      "B.干预措施",
+      "C.对照措施",
+      "D.结局指标",
+      "E.评价指标"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0230",
+    "source": "docx",
+    "docxIndex": 230,
+    "section": "课程章节测试 5.2",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "循证护理问题结构化的常用工具是( )",
+    "options": [
+      "A.PICOS",
+      "B.SWOT",
+      "C.SMART",
+      "D.FAME",
+      "E.GRADE"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0233",
+    "source": "docx",
+    "docxIndex": 233,
+    "section": "课程章节测试 5.2",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "以下哪项不是循证护理的基本要素( )",
+    "options": [
+      "A.最佳证据",
+      "B.护理人员判断",
+      "C.患者偏好",
+      "D.医院等级",
+      "E.应用场景"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0236",
+    "source": "docx",
+    "docxIndex": 236,
+    "section": "课程章节测试 5.2",
+    "type": "多选",
+    "originalNumber": 6,
+    "stem": "基于质性研究的循证问题应包含以下几个要素( )",
+    "options": [
+      "A.质性研究的类型(study design)",
+      "B.患者和服务对象(participant)",
+      "C.感兴趣的现象(interest of phenomena)",
+      "D.具体的情形(context)",
+      "E.结局(outcome)"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0239",
+    "source": "docx",
+    "docxIndex": 239,
+    "section": "课程章节测试 5.2",
+    "type": "多选",
+    "originalNumber": 7,
+    "stem": "循证问题的来源包括( )",
+    "options": [
+      "A.临床实践",
+      "B.文献阅读",
+      "C.患者主观感受",
+      "D.护理质量评估",
+      "E.专业共识"
+    ],
+    "originalAnswer": "ABDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0242",
+    "source": "docx",
+    "docxIndex": 242,
+    "section": "课程章节测试 5.2",
+    "type": "多选",
+    "originalNumber": 8,
+    "stem": "循证护理问题结构化的常用工具包括( )",
+    "options": [
+      "A.PICOS",
+      "B.PEO",
+      "C.PICO",
+      "D.GREED",
+      "E.SWOT"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0245",
+    "source": "docx",
+    "docxIndex": 245,
+    "section": "课程章节测试 5.2",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "提出循证问题时,应注意的问题包括( )",
+    "options": [
+      "A.问题应具体化、结构化",
+      "B.问题应具有重要性及实用性",
+      "C.问题应易于检索及回答",
+      "D.问题应结合临床实际",
+      "E.问题应避免涉及患者价值观"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0248",
+    "source": "docx",
+    "docxIndex": 248,
+    "section": "课程章节测试 5.2",
+    "type": "多选",
+    "originalNumber": 10,
+    "stem": "质性研究的循证问题结构包括( )",
+    "options": [
+      "A.研究对象",
+      "B.感兴趣的现象",
+      "C.具体情形",
+      "D.研究设计",
+      "E.干预措施"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0252",
+    "source": "docx",
+    "docxIndex": 252,
+    "section": "课程章节测试 6.3",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "下面哪一项属于“6S”分类模型中最高等级的循证证据资源( )",
+    "options": [
+      "A.WHO 出版的传染病预防指南",
+      "B.BMJ Best Practice 出版的临床实践手册及质量评估标准",
+      "C.JBICONNECT 证据总结资料库发表的系统性评价摘要",
+      "D.Cochrane 系统评价",
+      "E.常用医学数据库(例如 PubMed)收集的质性研究报告"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0255",
+    "source": "docx",
+    "docxIndex": 255,
+    "section": "课程章节测试 6.3",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "被认为是评价干预措施疗效的最佳信息资源的是( )",
+    "options": [
+      "A.专家意见",
+      "B.传统治疗护理标准",
+      "C.Cochrane 系统评价",
+      "D.团队意见",
+      "E.案例分析"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0258",
+    "source": "docx",
+    "docxIndex": 258,
+    "section": "课程章节测试 6.3",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下列哪个是目前全球最大的护理及相关健康领域文献数据库( )",
+    "options": [
+      "A.CINAHL",
+      "B.CBM",
+      "C.PubMed",
+      "D.Embase",
+      "E.Web of Science"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0261",
+    "source": "docx",
+    "docxIndex": 261,
+    "section": "课程章节测试 6.3",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "证据资源检索的第一个步骤是( )",
+    "options": [
+      "A.选择可能覆盖所研究临床问题的数据库",
+      "B.明确临床护理问题",
+      "C.确定恰当的检索词",
+      "D.提出循证问题",
+      "E.明确研究对象"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0264",
+    "source": "docx",
+    "docxIndex": 264,
+    "section": "课程章节测试 6.3",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "在文献检索过程中,研究者可以考虑用( )来扩大检索范围",
+    "options": [
+      "A.NOT(逻辑非)",
+      "B.出版年限",
+      "C.研究对象的年龄",
+      "D.OR(逻辑或)",
+      "E.AND(逻辑与)"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0267",
+    "source": "docx",
+    "docxIndex": 267,
+    "section": "课程章节测试 6.3",
+    "type": "多选",
+    "originalNumber": 6,
+    "stem": "下列关于 Cochrane 协作网正确的描述是( )",
+    "options": [
+      "A.Cochrane 协作网是一个营利性且独立的国际组织",
+      "B.1993 年在英国成立",
+      "C.Cochrane 协作网是 Cochrane 图书馆的主要......(原题此选项被界面按钮遮挡)",
+      "D.可以制作、保存、传播和更新医疗卫生各领域防治措施的系统综述",
+      "E.Cochrane 协作网为 WHO 的卫生决策提供建议"
+    ],
+    "originalAnswer": "BDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0270",
+    "source": "docx",
+    "docxIndex": 270,
+    "section": "课程章节测试 6.3",
+    "type": "多选",
+    "originalNumber": 7,
+    "stem": "在文献检索过程中,研究者可以考虑用( )来限制、缩小搜索范围",
+    "options": [
+      "A.出版年限",
+      "B.研究对象的性别和年龄",
+      "C.OR(逻辑或)",
+      "D.语言",
+      "E.研究设计"
+    ],
+    "originalAnswer": "ABDE\n注:本章第 6 题的 C 选项在原截图中被界面按钮遮挡,未能完整录入,不影响该题作答与答案。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0275",
+    "source": "docx",
+    "docxIndex": 275,
+    "section": "课程章节测试 7.2",
+    "type": "多选",
+    "originalNumber": 1,
+    "stem": "文献评价应从哪些方面进行( )",
+    "options": [
+      "A.研究对象",
+      "B.研究设计",
+      "C.统计分析",
+      "D.结果的观察",
+      "E.资料的收集整理"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0278",
+    "source": "docx",
+    "docxIndex": 278,
+    "section": "课程章节测试 7.2",
+    "type": "多选",
+    "originalNumber": 2,
+    "stem": "文献评价的目的和意义主要体现在以下几个方面( )",
+    "options": [
+      "A.是系统评价的必要步骤",
+      "B.为临床护理人员节省宝贵的时间",
+      "C.为卫生政策的制定提供可靠依据",
+      "D.可以帮助科研人员节约研究经费",
+      "E.是申报科研项目的依据"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0281",
+    "source": "docx",
+    "docxIndex": 281,
+    "section": "课程章节测试 7.2",
+    "type": "多选",
+    "originalNumber": 3,
+    "stem": "文献质量评价基本要素的内部真实性包括( )",
+    "options": [
+      "A.选择偏倚",
+      "B.实施偏倚",
+      "C.测量偏倚",
+      "D.计算偏倚",
+      "E.实验偏倚"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0284",
+    "source": "docx",
+    "docxIndex": 284,
+    "section": "课程章节测试 7.2",
+    "type": "多选",
+    "originalNumber": 4,
+    "stem": "文献严格评价的基本要素包括文献的( )",
+    "options": [
+      "A.内部真实性",
+      "B.可行性",
+      "C.临床重要性",
+      "D.必要性",
+      "E.适用性"
+    ],
+    "originalAnswer": "ACE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0287",
+    "source": "docx",
+    "docxIndex": 287,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "对文献进行严格评价时,研究结果的重要性是指( )",
+    "options": [
+      "A.研究是否具有临床价值",
+      "B.研究是否有临床意义",
+      "C.该研究是否属于最高级别的证据资源",
+      "D.研究结果是否能用于商业用途",
+      "E.研究结果的评价标准是否一致"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0290",
+    "source": "docx",
+    "docxIndex": 290,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "评价队列研究真实性时,不需关注( )",
+    "options": [
+      "A.暴露因素测评方法",
+      "B.混杂因素控制",
+      "C.随访时间",
+      "D.作者年龄",
+      "E.结局指标测评方法"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0293",
+    "source": "docx",
+    "docxIndex": 293,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "关于“分配隐藏”,以下说法正确的是( )",
+    "options": [
+      "A.指研究对象不知道自己属于哪一组",
+      "B.指研究者不知道研究对象的分组情况",
+      "C.指随机分配方案对研究者保密",
+      "D.指结果测评者不知道分组情况",
+      "E.指数据分析者不知道分组情况"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0296",
+    "source": "docx",
+    "docxIndex": 296,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "诊断性试验中,金标准的作用是( )",
+    "options": [
+      "A.替代诊断性试验",
+      "B.验证诊断性试验的准确性",
+      "C.提高诊断速度",
+      "D.降低医疗成本",
+      "E.简化诊断流程"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0299",
+    "source": "docx",
+    "docxIndex": 299,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 9,
+    "stem": "在质性研究中,“哲学基础与方法学是否一致”主要评价的是( )",
+    "options": [
+      "A.研究对象的代表性",
+      "B.研究过程的逻辑一致性",
+      "C.资料收集的规范性",
+      "D.结果阐释的客观性",
+      "E.伦理审查的完整性"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0302",
+    "source": "docx",
+    "docxIndex": 302,
+    "section": "课程章节测试 7.2",
+    "type": "单选",
+    "originalNumber": 10,
+    "stem": "在横断面研究的评价中,“是否采用有效、可信的方法测评暴露因素”主要关注( )",
+    "options": [
+      "A.研究对象的代表性",
+      "B.测量工具的信效度",
+      "C.样本量的充足性",
+      "D.统计方法的恰当性",
+      "E.结果报告的完整性"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0306",
+    "source": "docx",
+    "docxIndex": 306,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "系统评价与传统文献综述的重要区别在于( )",
+    "options": [
+      "A.是否制定检索策略",
+      "B.所选数据库的数量",
+      "C.参与的研究者数量",
+      "D.所纳入文献的数量",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0309",
+    "source": "docx",
+    "docxIndex": 309,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "系统评价和传统文献综述的主要区别是( )",
+    "options": [
+      "A.参与的研究者数量",
+      "B.所选数据库的数量",
+      "C.减少偏倚的程度不同",
+      "D.所纳入文献的数量",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0312",
+    "source": "docx",
+    "docxIndex": 312,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下列描述中,属于传统文献综述的特征的是( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0315",
+    "source": "docx",
+    "docxIndex": 315,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "对文献质量的严格评价,应包括哪些方面( )",
+    "options": [
+      "A.内部真实性、外部真实性、临床适用性",
+      "B.内部真实性、临床重要性、临床适用性",
+      "C.外部真实性、临床重要性、临床适用性",
+      "D.内部真实性、外部真实性、临床重要性",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0318",
+    "source": "docx",
+    "docxIndex": 318,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "依照循证医学的视角,下列哪一项证据对临床实践最具有指导价值( )",
+    "options": [
+      "A.Meta 分析",
+      "B.案例分析",
+      "C.临床经验",
+      "D.传统综述",
+      "E.专业学术团体的意见"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0321",
+    "source": "docx",
+    "docxIndex": 321,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "系统评价对各单独研究的结果进行定量合成的统计方法是( )",
+    "options": [
+      "A.卡方检验",
+      "B.秩和检验",
+      "C.Meta 分析",
+      "D.T 检验",
+      "E.单因素分析"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0324",
+    "source": "docx",
+    "docxIndex": 324,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "系统评价中定量系统评价应用最多的分析是( )",
+    "options": [
+      "A.Pooled 分析",
+      "B.前瞻性的 Pooled 分析",
+      "C.Meta 分析",
+      "D.单因素分析",
+      "E.多因素分析"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0327",
+    "source": "docx",
+    "docxIndex": 327,
+    "section": "课程章节测试 8.4",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "关于 Meta 分析与系统评价的描述,正确的是( )",
+    "options": [
+      "A.系统评价一定要对相关研究的结果进行定量评价",
+      "B.系统评价一定要对相关研究的结果进行定量合成",
+      "C.Meta 分析是对多个目的相同、性质相近的医学研究所进行的一种定量综合分析方法",
+      "D.Meta 分析一定要将相关研究的结果进行定性合成"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0330",
+    "source": "docx",
+    "docxIndex": 330,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "下列关于系统评价和传统文献综述的共同点的描述,正确的有( )",
+    "options": [
+      "A.两者都可为某一领域或专业提供大量的新知识和新信息",
+      "B.两者都便于读者能在较短时间内了解某一专题的研究概况和发展方向",
+      "C.两者都属于回顾性、观察性研究和评价",
+      "D.两者都可以避免系统偏倚和随机错误",
+      "E.两者都不要求定期根据新的试验结果更新"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0333",
+    "source": "docx",
+    "docxIndex": 333,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 10,
+    "stem": "下列关于系统评价的描述,正确的有( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "ABDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0336",
+    "source": "docx",
+    "docxIndex": 336,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 11,
+    "stem": "下列描述中,哪些属于系统评价从方法学上的分类( )",
+    "options": [
+      "A.随机对照试验的系统评价",
+      "B.非随机对照试验的系统评价",
+      "C.观察性研究的系统评价",
+      "D.诊断试验的系统评价",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0339",
+    "source": "docx",
+    "docxIndex": 339,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 12,
+    "stem": "系统评价的选题,应遵循哪些基本原则( )",
+    "options": [
+      "A.实用性",
+      "B.必要性",
+      "C.科学性",
+      "D.创新性",
+      "E.可行性"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0342",
+    "source": "docx",
+    "docxIndex": 342,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 13,
+    "stem": "系统评价在确立题目时,应围绕研究问题明确哪些要素( )",
+    "options": [
+      "A.研究对象的类型(P)",
+      "B.研究的干预措施和对照的措施(I、C)",
+      "C.研究的结局指标(O)",
+      "D.研究的类型(S)",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0345",
+    "source": "docx",
+    "docxIndex": 345,
+    "section": "课程章节测试 8.4",
+    "type": "多选",
+    "originalNumber": 14,
+    "stem": "对文献质量的严格评价应包括哪些方面( )",
+    "options": [
+      "A.内部真实性",
+      "B.外部真实性",
+      "C.临床适用性",
+      "D.统计学方法",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "ABC\n注:本章第 8 题在原截图中仅显示 A—D 四个选项,E 选项被界面遮挡;正确选项为 C,理由见第三部分“易错点”。",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0350",
+    "source": "docx",
+    "docxIndex": 350,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "Meta 分析最常采用什么来展示其统计分析的结果( )",
+    "options": [
+      "A.漏斗图",
+      "B.森林图",
+      "C.点状图",
+      "D.锥形图",
+      "E.条形图"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0353",
+    "source": "docx",
+    "docxIndex": 353,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "如果漏斗图呈明显的不对称,说明( )",
+    "options": [
+      "A.统计学检验效能不够",
+      "B.各个独立研究的同质性差",
+      "C.合并效应值没有统计学意义",
+      "D.可能存在偏倚",
+      "E.以上描述均不正确"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0356",
+    "source": "docx",
+    "docxIndex": 356,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下列哪项不是 Meta 分析的类型( )",
+    "options": [
+      "A.常规 Meta 分析",
+      "B.网状 Meta 分析",
+      "C.累积 Meta 分析",
+      "D.质性 Meta 分析",
+      "E.单组率 Meta 分析"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0359",
+    "source": "docx",
+    "docxIndex": 359,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "Meta 分析最核心的特点是( )",
+    "options": [
+      "A.全面收集文献",
+      "B.定性分析为主",
+      "C.提高统计效能",
+      "D.系统、透明、可重复",
+      "E.依赖专家意见"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0362",
+    "source": "docx",
+    "docxIndex": 362,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "当相对危险度 RR<1 时,表示( )",
+    "options": [
+      "A.两组无差异",
+      "B.暴露因素或干预措施增加结局的风险性",
+      "C.暴露因素或干预措施降低结局的风险性",
+      "D.此次随机对照研究结果无临床意义",
+      "E.两组有差异"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0365",
+    "source": "docx",
+    "docxIndex": 365,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "下列哪项不是 Meta 分析的统计步骤( )",
+    "options": [
+      "A.异质性检验",
+      "B.合并效应量",
+      "C.绘制森林图",
+      "D.实验设计",
+      "E.敏感性分析"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0368",
+    "source": "docx",
+    "docxIndex": 368,
+    "section": "课程章节测试 9.4",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "意向性分析是为了减少( )",
+    "options": [
+      "A.选择偏倚",
+      "B.失访偏倚",
+      "C.测量偏倚",
+      "D.实施偏倚",
+      "E.发表偏倚"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0371",
+    "source": "docx",
+    "docxIndex": 371,
+    "section": "课程章节测试 9.4",
+    "type": "多选",
+    "originalNumber": 8,
+    "stem": "连续资料的效应指标包括( )",
+    "options": [
+      "A.WDM",
+      "B.OR",
+      "C.SMD",
+      "D.RR",
+      "E.ARR"
+    ],
+    "originalAnswer": "AC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0374",
+    "source": "docx",
+    "docxIndex": 374,
+    "section": "课程章节测试 9.4",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "下列哪些是发表偏倚的来源( )",
+    "options": [
+      "A.作者不投稿阴性结果",
+      "B.杂志拒稿阴性结果",
+      "C.语言偏倚",
+      "D.检索不全面",
+      "E.所有以上"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0377",
+    "source": "docx",
+    "docxIndex": 377,
+    "section": "课程章节测试 9.4",
+    "type": "多选",
+    "originalNumber": 10,
+    "stem": "下列哪些是 Meta 分析中敏感性分析的方法( )",
+    "options": [
+      "A.更换统计模型",
+      "B.剔除低质量研究",
+      "C.改变纳入标准",
+      "D.所有以上",
+      "E.仅 A 和 B"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0381",
+    "source": "docx",
+    "docxIndex": 381,
+    "section": "课程章节测试 11.2",
+    "type": "多选",
+    "originalNumber": 1,
+    "stem": "以下提高了循证医学证据的质量的是( )",
+    "options": [
+      "A.RCT 报告标准",
+      "B.动物试验伦理制度",
+      "C.临床试验注册制度",
+      "D.系统综述的报告标准和注册制度",
+      "E.Meta 分析的报告标准和注册制度"
+    ],
+    "originalAnswer": "ACDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0384",
+    "source": "docx",
+    "docxIndex": 384,
+    "section": "课程章节测试 11.2",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "所有的医疗卫生领域的决策都受到 3 个因素的影响:资源,资源分配中的价值取向和( )",
+    "options": [
+      "A.经验",
+      "B.数据",
+      "C.证据",
+      "D.效果",
+      "E.结果"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0387",
+    "source": "docx",
+    "docxIndex": 387,
+    "section": "课程章节测试 11.2",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下面哪一项属于原始研究证据( )",
+    "options": [
+      "A.临床实践指南",
+      "B.多项 RCT 及其他干预性研究的系统评价",
+      "C.多中心临床药物随机对照试验报告",
+      "D.文献回顾",
+      "E.Meta 分析报告"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0390",
+    "source": "docx",
+    "docxIndex": 390,
+    "section": "课程章节测试 11.2",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "下列关于循证护理领域证据的特征描述错误的是( )",
+    "options": [
+      "A.证据具有等级性",
+      "B.证据的等级系统包括证据的质量等级和推荐等级",
+      "C.循证护理领域证据是独特、单一的",
+      "D.随机对照试验提供的证据最能科学地反应干预效果的实证",
+      "E.护理研究对象和内容的复杂性决定了研究类型的多样性"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0394",
+    "source": "docx",
+    "docxIndex": 394,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "指南工作组成员的组成可有( )",
+    "options": [
+      "A.医疗护理提供者",
+      "B.所研究领域的临床专家",
+      "C.患者",
+      "D.方法学专家",
+      "E.以上均可"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0397",
+    "source": "docx",
+    "docxIndex": 397,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "关于成立指南工作组时应遵循原则的描述,不正确的是( )",
+    "options": [
+      "A.多学科性",
+      "B.方法学家参与的重要性",
+      "C.考虑患者的价值观意愿",
+      "D.考虑潜在的利益冲突",
+      "E.仅需考虑经济效益"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0400",
+    "source": "docx",
+    "docxIndex": 400,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "下列关于指南应遵循原则的描述,正确的是( )",
+    "options": [
+      "A.应基于当前可获得的系统评价",
+      "B.应该多学科共同协作",
+      "C.考虑患者的价值观",
+      "D.应及时更新",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0403",
+    "source": "docx",
+    "docxIndex": 403,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "下列证据等级最强的是( )",
+    "options": [
+      "A.专家意见",
+      "B.传统治疗护理标准",
+      "C.临床经验",
+      "D.循证临床实践指南",
+      "E.案例分析"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0406",
+    "source": "docx",
+    "docxIndex": 406,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "被认为是评价干预措施疗效的最佳信息资源的是( )",
+    "options": [
+      "A.专家意见",
+      "B.传统治疗护理标准",
+      "C.Cochrane 系统评价",
+      "D.团队意见",
+      "E.案例分析"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0409",
+    "source": "docx",
+    "docxIndex": 409,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "下列描述中,不属于系统评价的特征的是( )",
+    "options": [
+      "A.有明确的检索策略",
+      "B.原始文献的选择有明确的选择标准",
+      "C.不要求定时更新",
+      "D.有严格的评价方法",
+      "E.常集中于某一临床问题"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0412",
+    "source": "docx",
+    "docxIndex": 412,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "下列属于临床实践指南改编方法 9 个模块的是( )",
+    "options": [
+      "A.准备框架",
+      "B.检索和筛选指南",
+      "C.评价指南",
+      "D.外部审稿",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0415",
+    "source": "docx",
+    "docxIndex": 415,
+    "section": "课程章节测试 12.2",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "下列属于指南适用性评价的是( )",
+    "options": [
+      "A.是否回答了临床需要解决的问题",
+      "B.组织机构方面",
+      "C.患者方面",
+      "D.经济方面",
+      "E.以上描述均正确"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0418",
+    "source": "docx",
+    "docxIndex": 418,
+    "section": "课程章节测试 12.2",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "临床实践指南根据制定的方法或用户不同进行分类,可包含( )",
+    "options": [
+      "A.循证临床实践指南",
+      "B.基于专家共识的指南",
+      "C.医疗实践指南",
+      "D.患者指南",
+      "E.政府指南"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0422",
+    "source": "docx",
+    "docxIndex": 422,
+    "section": "课程章节测试 13.2",
+    "type": "多选",
+    "originalNumber": 1,
+    "stem": "证据综合的三种主要形式包括( )",
+    "options": [
+      "A.系统评价",
+      "B.临床实践指南",
+      "C.证据总结",
+      "D.个案报告",
+      "E.质性研究"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0425",
+    "source": "docx",
+    "docxIndex": 425,
+    "section": "课程章节测试 13.2",
+    "type": "多选",
+    "originalNumber": 2,
+    "stem": "证据总结完成之后,为促进临床转化,可以开发哪些传播工具( )",
+    "options": [
+      "A.临床核查表/Checklist",
+      "B.健康教育海报、宣教单页",
+      "C.操作流程图",
+      "D.培训手册",
+      "E.短视频科普材料"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0428",
+    "source": "docx",
+    "docxIndex": 428,
+    "section": "课程章节测试 13.2",
+    "type": "多选",
+    "originalNumber": 3,
+    "stem": "证据汇总过程中遇到证据冲突,处理原则错误的是( )",
+    "options": [
+      "A.遵循高质量证据优先",
+      "B.新发表证据优先",
+      "C.直接采纳样本量最小的研究",
+      "D.直接舍弃所有冲突证据",
+      "E.主观选择自己临床经验认同的证据"
+    ],
+    "originalAnswer": "CDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0431",
+    "source": "docx",
+    "docxIndex": 431,
+    "section": "课程章节测试 13.2",
+    "type": "多选",
+    "originalNumber": 4,
+    "stem": "在 6S 证据金字塔中,可以检索到指南、系统评价、证据总结的资源来源有( )",
+    "options": [
+      "A.JBI、Cochrane Library",
+      "B.NICE、SIGN、NGC",
+      "C.AHA、ACC、ESC 专业学会网站",
+      "D.知网、万方、CBM、PubMed",
+      "E.普通网络科普公众号"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0434",
+    "source": "docx",
+    "docxIndex": 434,
+    "section": "课程章节测试 13.2",
+    "type": "多选",
+    "originalNumber": 5,
+    "stem": "证据总结选题四原则包含( )",
+    "options": [
+      "A.立足临床实际需要",
+      "B.避免重复更新",
+      "C.具备充足证据基础",
+      "D.选题充分聚焦,不宜过大",
+      "E.优先选择没有任何文献的全新问题"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0437",
+    "source": "docx",
+    "docxIndex": 437,
+    "section": "课程章节测试 13.2",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "证据总结完整制作六步骤正确顺序是( )",
+    "options": [
+      "A.问题确立→结构化证据检索→证据筛选→证据质量评价→证据汇总分级→形成实践意见",
+      "B.证据检索→问题确立→证据筛选→证据汇总→质量评价→形成建议",
+      "C.问题确立→证据筛选→证据检索→证据质量→汇总分级→形成意见",
+      "D.问题确立→结构化证据检索→证据质量评价→证据筛选→汇总分级→形成意见",
+      "E.证据检索→证据筛选→问题确立→证据评价→汇总→形成实践意见"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0440",
+    "source": "docx",
+    "docxIndex": 440,
+    "section": "课程章节测试 13.2",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "对临床实践指南进行方法学质量评价,推荐使用的工具为( )",
+    "options": [
+      "A.AMSTAR 2",
+      "B.JBI 专家共识评价工具",
+      "C.AGREE II",
+      "D.CASE",
+      "E.GRADE"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0443",
+    "source": "docx",
+    "docxIndex": 443,
+    "section": "课程章节测试 13.2",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "按照 6S 证据金字塔模型,证据检索的正确检索顺序为( )",
+    "options": [
+      "A.自下而上,优先检索原始研究",
+      "B.自上而下,优先检索证据总结、指南知识库",
+      "C.优先检索中文数据库,再检索指南网",
+      "D.优先检索期刊原始论文,再看系统评价",
+      "E.不分顺序,随机检索数据库"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0446",
+    "source": "docx",
+    "docxIndex": 446,
+    "section": "课程章节测试 13.2",
+    "type": "单选",
+    "originalNumber": 9,
+    "stem": "在制作证据总结,构建循证问题时,专门用于证据总结与临床转化的框架是( )",
+    "options": [
+      "A.PICOS",
+      "B.PEO",
+      "C.PIPOST",
+      "D.SPIDER",
+      "E.FINER"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0449",
+    "source": "docx",
+    "docxIndex": 449,
+    "section": "课程章节测试 13.2",
+    "type": "单选",
+    "originalNumber": 10,
+    "stem": "证据总结是由哪一种研究方法演变而来( )",
+    "options": [
+      "A.Meta 分析",
+      "B.快速综述(rapid review)",
+      "C.系统评价",
+      "D.原始随机对照研究",
+      "E.横断面调查"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0453",
+    "source": "docx",
+    "docxIndex": 453,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 1,
+    "stem": "以下哪几项属于卫生技术的范畴( )",
+    "options": [
+      "A.药物",
+      "B.医疗器械",
+      "C.医学信息系统",
+      "D.行政管理体系",
+      "E.医疗方案"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0456",
+    "source": "docx",
+    "docxIndex": 456,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 2,
+    "stem": "卫生技术评估主要是评估卫生技术的( )",
+    "options": [
+      "A.技术特性",
+      "B.安全性",
+      "C.有效性",
+      "D.经济性",
+      "E.伦理适应性"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0459",
+    "source": "docx",
+    "docxIndex": 459,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 3,
+    "stem": "以下哪些属于评估指标中的结果指标( )",
+    "options": [
+      "A.发病率",
+      "B.病死率",
+      "C.治愈率",
+      "D.血糖值",
+      "E.血脂"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0462",
+    "source": "docx",
+    "docxIndex": 462,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 4,
+    "stem": "以下哪几项可以用来评估效应值( )",
+    "options": [
+      "A.标准博弈法",
+      "B.时间交换法",
+      "C.健康效用指数",
+      "D.欧洲五维量表",
+      "E.福祉质量量表"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0465",
+    "source": "docx",
+    "docxIndex": 465,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 5,
+    "stem": "卫生技术的社会伦理评估指标主要涉及( )",
+    "options": [
+      "A.社会价值",
+      "B.生命伦理",
+      "C.法律法规",
+      "D.复杂性",
+      "E.经济性"
+    ],
+    "originalAnswer": "ABC",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0468",
+    "source": "docx",
+    "docxIndex": 468,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 6,
+    "stem": "以下哪几项是卫生技术应用于临床的首要条件( )",
+    "options": [
+      "A.经济性",
+      "B.伦理适应性",
+      "C.安全性",
+      "D.有效性",
+      "E.社会适应性"
+    ],
+    "originalAnswer": "CD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0471",
+    "source": "docx",
+    "docxIndex": 471,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 7,
+    "stem": "以下哪些技术应该进行卫生技术评估( )",
+    "options": [
+      "A.新出现的卫生技术",
+      "B.单位成本高的卫生技术",
+      "C.存在一定伦理、法律问题的卫生技术",
+      "D.评估结果可能会改变实践而影响临床结局的技术",
+      "E.累计成本高的卫生技术"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0474",
+    "source": "docx",
+    "docxIndex": 474,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 8,
+    "stem": "卫生技术评估的研究过程包括( )",
+    "options": [
+      "A.确认",
+      "B.研究",
+      "C.整合",
+      "D.传播",
+      "E.维持"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0477",
+    "source": "docx",
+    "docxIndex": 477,
+    "section": "课程章节测试 21.2",
+    "type": "多选",
+    "originalNumber": 9,
+    "stem": "卫生技术评估的结果可影响( )",
+    "options": [
+      "A.影响患者及家属的选择",
+      "B.影响医生的决策及技术使用率",
+      "C.影响政府的政策",
+      "D.影响医保付费政策",
+      "E.影响医院经费的投入"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0480",
+    "source": "docx",
+    "docxIndex": 480,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 10,
+    "stem": "卫生技术评估的意义除外( )",
+    "options": [
+      "A.有利于确保患者安全",
+      "B.为各类决策者提供科学依据",
+      "C.为卫生资源配置提供决策依据",
+      "D.可权衡技术对社会发展的影响",
+      "E.可为患者决定是否接受该治疗提供依据"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0483",
+    "source": "docx",
+    "docxIndex": 483,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 11,
+    "stem": "在常规条件下将某技术应用于患者所产生的有效性为( )",
+    "options": [
+      "A.效力",
+      "B.效果",
+      "C.效益",
+      "D.效率",
+      "E.效应"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0486",
+    "source": "docx",
+    "docxIndex": 486,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 12,
+    "stem": "通过比较某项卫生技术于备选方案在消耗相同的成本后获得的效果大小,或获得相同效果所消耗的成本多少,来确定选择方案的是( )",
+    "options": [
+      "A.最小成本分析",
+      "B.成本-效益分析",
+      "C.成本效果分析",
+      "D.成本分析",
+      "E.成本-效用分析"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0489",
+    "source": "docx",
+    "docxIndex": 489,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 13,
+    "stem": "卫生技术评估的安全性特性中,某药物或技术可以被认为是“安全”,是指( )",
+    "options": [
+      "A.绝对安全的药物或技术",
+      "B.绝对有效的药物或技术",
+      "C.某药物或技术的风险可以被病人接受",
+      "D.某药物或技术的风险可以被病人、医生、社会及卫生政策制定者接受",
+      "E.某药物或技术的风险可以被卫生政策制定者接受"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0492",
+    "source": "docx",
+    "docxIndex": 492,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 14,
+    "stem": "传播卫生技术评估结果可采用( )",
+    "options": [
+      "A.发表论文",
+      "B.会议",
+      "C.电视广播",
+      "D.社区宣传",
+      "E.以上均可"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0495",
+    "source": "docx",
+    "docxIndex": 495,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 15,
+    "stem": "以下哪项不属于卫生技术伦理评估的内容( )",
+    "options": [
+      "A.该技术的应用是否会危及人的完整性",
+      "B.该技术的应用是否涉及社会价值观",
+      "C.该技术的应用是否会危及或改变医患关系",
+      "D.参与该项技术评估的人会有什么获益",
+      "E.该项技术是否具有安全性"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0498",
+    "source": "docx",
+    "docxIndex": 498,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 16,
+    "stem": "以下哪一项不是影响卫生技术评估结果产生影响的因素( )",
+    "options": [
+      "A.医院的级别",
+      "B.患者的病情",
+      "C.医务人员的能力及培训情况",
+      "D.医院的技术力量",
+      "E.当地的经济状况"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0501",
+    "source": "docx",
+    "docxIndex": 501,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 17,
+    "stem": "在对急性心肌梗死的治疗方式进行安全性评估时,可以以下指标作为评价指标除外( )",
+    "options": [
+      "A.死亡率",
+      "B.冠脉再通率",
+      "C.胸痛发生率",
+      "D.术后并发症发生率",
+      "E.术中并发症发生率"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0504",
+    "source": "docx",
+    "docxIndex": 504,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 18,
+    "stem": "一项高费用的卫生技术的推广涉及最主要的问题可能是( )",
+    "options": [
+      "A.有效性",
+      "B.安全性",
+      "C.伦理性",
+      "D.公平性",
+      "E.时效性"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null
+  },
+  {
+    "rawId": "docx-p0507",
+    "source": "docx",
+    "docxIndex": 507,
+    "section": "课程章节测试 21.2",
+    "type": "单选",
+    "originalNumber": 19,
+    "stem": "不属于快速卫生技术评估的特点的是( )",
+    "options": [
+      "A.全面性",
+      "B.时效性",
+      "C.有效性",
+      "D.可转化性",
+      "E.科学性"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null
+  }
+]

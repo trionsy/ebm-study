@@ -1,0 +1,39 @@
+{
+  "pdfPages": 8,
+  "docxStructure": {
+    "paragraphs": 588,
+    "tables": 4,
+    "tableRows": [
+      6,
+      8,
+      8,
+      11
+    ],
+    "tableQuestions": 0,
+    "questionParagraphRange": [
+      5,
+      509
+    ]
+  },
+  "counts": {
+    "pdf": 53,
+    "docx": 156,
+    "merged": 152
+  },
+  "pdfTypes": {
+    "填空": 7,
+    "单选": 21,
+    "多选": 7,
+    "名词解释": 6,
+    "简答": 9,
+    "论述": 3
+  },
+  "docxTypes": {
+    "填空": 7,
+    "单选": 83,
+    "多选": 48,
+    "名词解释": 6,
+    "简答": 9,
+    "论述": 3
+  }
+}

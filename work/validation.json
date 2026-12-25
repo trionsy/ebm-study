@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "docx-p0267: source explicitly reports obscured text",
+    "docx-p0327: only 4 options in source"
+  ],
+  "counts": {
+    "pdf": 53,
+    "docx": 156,
+    "merged": 152,
+    "pdfPages": 8,
+    "images": 8,
+    "pdfMissingAnswers": 18,
+    "docxMissingAnswers": 0,
+    "crossPage": 2,
+    "conflicts": 0
+  }
+}

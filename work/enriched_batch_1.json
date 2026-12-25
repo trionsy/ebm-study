@@ -1,0 +1,1840 @@
+[
+  {
+    "rawId": "docx-p0005",
+    "source": "docx",
+    "docxIndex": 5,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 1,
+    "stem": "循证医学的基础可以概括为五个方面:素质良好的临床医生、最佳研究证据、临床流行病学基本方法和知识、患者的参与和协作和必要的医疗环境和条件。",
+    "options": [],
+    "originalAnswer": "素质良好的临床医生；最佳研究证据；临床流行病学基本方法和知识；患者的参与和协作；必要的医疗环境和条件",
+    "originalExplanation": null,
+    "id": "ebm-001",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-01",
+      "docx-p0005"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      1
+    ],
+    "docxOriginalNumbers": [
+      1
+    ],
+    "docxIndices": [
+      5
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "素质良好的临床医生,最佳研究证据,临床流行病学基本方法和知识,患者的参与和协作,必要的医疗环境和条件",
+    "docxAnswer": "素质良好的临床医生；最佳研究证据；临床流行病学基本方法和知识；患者的参与和协作；必要的医疗环境和条件",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "素质良好的临床医生；最佳研究证据；临床流行病学基本方法和知识；患者的参与和协作；必要的医疗环境和条件",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本题考查循证医学实践的五大基础（人卫版《循证医学》总论）。可以这样理解：①素质良好的临床医生——证据要靠有经验的医生去检索、评价并结合病情使用，人是执行主体；②最佳研究证据——当前可获得的最新、最可靠的研究结果，是循证决策的原料与核心；③临床流行病学基本方法和知识——提供科研设计、测量与评价（DME）的方法学工具，用来判断证据真假好坏；④患者的参与和协作——诊疗决策必须尊重患者的价值观与意愿，医患共同决策；⑤必要的医疗环境和条件——设备、经费、卫生资源等保障，否则再好的证据也落不了地。五者缺一不可。注意第一要素是“临床医生”而不是护士或其他人员（对应单选第1题的陷阱）。",
+    "mnemonic": "五基础口诀：好医生、好证据、好方法（临床流行病学）、患者参与、环境条件。",
+    "pitfall": "第一基础是“素质良好的临床医生”，别写成“护士”；五个方面要答全，漏一项就丢分。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": [
+      "素质良好的临床医生",
+      "最佳研究证据",
+      "临床流行病学",
+      "患者的参与和协作",
+      "医疗环境"
+    ]
+  },
+  {
+    "rawId": "docx-p0006",
+    "source": "docx",
+    "docxIndex": 6,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 2,
+    "stem": "循证医学要求的样本量比较大。",
+    "options": [],
+    "originalAnswer": "大",
+    "originalExplanation": null,
+    "id": "ebm-002",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-02",
+      "docx-p0006"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      2
+    ],
+    "docxOriginalNumbers": [
+      2
+    ],
+    "docxIndices": [
+      6
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "大",
+    "docxAnswer": "大",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "大",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学强调结论建立在足够样本量的研究之上。样本量太小时，抽样误差大、检验效能低，偶然因素容易左右结果，阴性结果也可能是“假阴性”。因此单个小样本研究的结论不可靠，循证医学更看重单个大样本随机对照试验（RCT），以及把多个研究合并、变相扩大样本量的系统评价/Meta分析。与传统医学多凭个人有限病例经验相比，“要求的样本量比较大”正是循证医学的重要特点之一。",
+    "mnemonic": "证据要“大”：大样本RCT或多研究合并，小样本说了不算。",
+    "pitfall": "空格填“大”，不要误填“小”；理解上记住大样本→误差小→结论稳。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": [
+      "大"
+    ]
+  },
+  {
+    "rawId": "docx-p0007",
+    "source": "docx",
+    "docxIndex": 7,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 3,
+    "stem": "循证医学与传统医学不同,它以结局终点指标为主要观察指标,如病死率等,而传统医学以疗效为指标,如症状的改善等。",
+    "options": [],
+    "originalAnswer": "结局终点；疗效",
+    "originalExplanation": null,
+    "id": "ebm-003",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-03",
+      "docx-p0007"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      3
+    ],
+    "docxOriginalNumbers": [
+      3
+    ],
+    "docxIndices": [
+      7
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "结局终点,疗效",
+    "docxAnswer": "结局终点；疗效",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "结局终点；疗效",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "这是循证医学与传统医学在观察指标上的核心区别。循证医学以“结局终点指标”（endpoint outcomes）为主要观察指标，即患者真正关心的硬终点：病死率、致残率、生存时间、严重并发症发生率等；传统医学则多以“疗效”类的中间/替代指标为主，如症状改善、体征好转、化验值变化。为什么强调硬终点？因为替代指标好转不等于患者最终获益——经典教训是心律失常抑制试验（CAST）：抗心律失常药能有效减少室性早搏（替代指标“有效”），却使患者死亡率反而升高。所以判断一个治疗是否真正有用，要看它能否改善最终结局。",
+    "mnemonic": "循证看“终点”（死亡、残疾），传统看“疗效”（症状好转）；早搏少了≠活得久了（CAST教训）。",
+    "pitfall": "两个空顺序别颠倒：前空“结局终点”属循证医学，后空“疗效”属传统医学。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": [
+      "结局终点",
+      "疗效"
+    ]
+  },
+  {
+    "rawId": "docx-p0008",
+    "source": "docx",
+    "docxIndex": 8,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 4,
+    "stem": "循证医学研究的临床问题常常来源于诊断、治疗、预防、转归、病因、副作用等临床实践的各个方面。",
+    "options": [],
+    "originalAnswer": "诊断；治疗；预防；转归；病因；副作用",
+    "originalExplanation": null,
+    "id": "ebm-004",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-04",
+      "docx-p0008"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      4
+    ],
+    "docxOriginalNumbers": [
+      4
+    ],
+    "docxIndices": [
+      8
+    ],
+    "chapter": "诊断性试验评价",
+    "pdfAnswer": "诊断,治疗,预防,转归,病因,副作用",
+    "docxAnswer": "诊断；治疗；预防；转归；病因；副作用",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "诊断；治疗；预防；转归；病因；副作用",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学的临床问题来自临床实践全过程，教材概括为六个方面：①诊断——某检查对该病的准确性如何（灵敏度、特异度）；②治疗——哪种疗法更有效更安全；③预防——疫苗、筛查等能否降低发病；④转归（预后）——患病后结局如何、有哪些预后因素；⑤病因——某暴露是否致病、危险因素是什么；⑥副作用——治疗带来的不良反应有多大。答题时按“诊、治、防、转、因、副”六字联想即可覆盖。这些也正是后续各论章节（诊断性试验评价、治疗证据评价、病因与预后研究等）的问题来源。",
+    "mnemonic": "六来源速记：诊治防转因副（诊断、治疗、预防、转归、病因、副作用）。",
+    "pitfall": "容易漏掉“转归”和“副作用”两项；“转归”即预后，不要写成“康复”。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": [
+      "诊断",
+      "治疗",
+      "预防",
+      "转归",
+      "病因"
+    ]
+  },
+  {
+    "rawId": "docx-p0009",
+    "source": "docx",
+    "docxIndex": 9,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 5,
+    "stem": "临床研究按照其科学性和可靠程度,其质量从高到低大体可以分为四级。",
+    "options": [],
+    "originalAnswer": "四",
+    "originalExplanation": null,
+    "id": "ebm-005",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-05",
+      "docx-p0009"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      5
+    ],
+    "docxOriginalNumbers": [
+      5
+    ],
+    "docxIndices": [
+      9
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "四",
+    "docxAnswer": "四",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "四",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "本课程口径：临床研究按科学性和可靠程度从高到低分为四级——一级：多个质量可靠的大样本RCT所做的系统评价/Meta分析；二级：单个大样本的随机对照试验；三级：设计良好的队列研究、病例对照研究等观察性研究；四级：专家意见、病例报告、临床经验、传统综述等。级别越高，受偏倚影响越小，结论越可信。注意区分：国际上有五级、九级或GRADE等多种分级体系，但本题库（配套简答题“证据的质量如何分级”）统一采用四级口径，考试按“四”作答。",
+    "mnemonic": "四级金字塔：多个RCT系统评价＞单个大样本RCT＞观察性研究＞专家意见。",
+    "pitfall": "别与国际上其他分级体系的级数混淆，本课考试口径就是“四级”。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": [
+      "四"
+    ]
+  },
+  {
+    "rawId": "docx-p0010",
+    "source": "docx",
+    "docxIndex": 10,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 6,
+    "stem": "Meta 分析中偏倚的测量包括:敏感性分析、漏斗图和失效安全系数。",
+    "options": [],
+    "originalAnswer": "敏感性分析；漏斗图；失效安全系数",
+    "originalExplanation": null,
+    "id": "ebm-006",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-06",
+      "docx-p0010"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      6
+    ],
+    "docxOriginalNumbers": [
+      6
+    ],
+    "docxIndices": [
+      10
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "敏感性分析,漏斗图,失效安全系数",
+    "docxAnswer": "敏感性分析；漏斗图；失效安全系数",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "敏感性分析；漏斗图；失效安全系数",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析中检测/衡量偏倚的三件工具：①敏感性分析——改变纳入标准、剔除低质量研究或更换统计模型后重新合并，看结论是否稳定，主要用于“检查偏倚”对结果的影响；②漏斗图——以效应量为横轴、样本量（或标准误）为纵轴作散点图，无偏倚时应呈对称倒漏斗形，明显不对称提示可能存在发表偏倚等偏倚；③失效安全系数（失效安全数，fail-safe N）——计算需要多少个未发表的阴性结果才能推翻当前阳性结论，专门用于估计发表偏倚的影响，数值越大结论越稳。三者常一起考“配对”：敏感性分析→查偏倚/稳定性；漏斗图→不对称=可能有偏倚；失效安全数→估发表偏倚。",
+    "mnemonic": "查偏倚三件套：敏感性分析看稳定、漏斗图看对称、失效安全数防“抽屉里的阴性”。",
+    "pitfall": "三个名称要写规范：“失效安全系数”也叫“失效安全数”，别写成“失访系数”。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": [
+      "敏感性分析",
+      "漏斗图",
+      "失效安全系数"
+    ]
+  },
+  {
+    "rawId": "docx-p0011",
+    "source": "docx",
+    "docxIndex": 11,
+    "section": "一、填空题",
+    "type": "填空",
+    "originalNumber": 7,
+    "stem": "Meta 分析常用的统计模型有:固定效应模型和随机效应模型。",
+    "options": [],
+    "originalAnswer": "固定效应模型；随机效应模型",
+    "originalExplanation": null,
+    "id": "ebm-007",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-填空-07",
+      "docx-p0011"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      7
+    ],
+    "docxOriginalNumbers": [
+      7
+    ],
+    "docxIndices": [
+      11
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "固定效应模型,随机效应模型",
+    "docxAnswer": "固定效应模型；随机效应模型",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "固定效应模型；随机效应模型",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析合并效应量的两大统计模型：①固定效应模型（fixed effect model）——假定各研究估计的是同一个真实效应，研究间差异仅由抽样误差引起，适用于异质性检验提示同质（如P>0.10且I²较小）时，常用Mantel-Haenszel法、方差倒数法等；②随机效应模型（random effects model）——假定各研究的真实效应本身存在差异（研究间变异+抽样误差），适用于存在明显异质性但仍可合并时，典型为DerSimonian-Laird法，其置信区间通常更宽、结论更保守。选择流程：先做异质性检验→同质用固定效应模型；有异质性先找原因（亚组分析、敏感性分析），仍决定合并时用随机效应模型；异质性过大则放弃定量合并，改做描述性分析。",
+    "mnemonic": "同质→固定效应；有异质→随机效应；异质太大→不合并只描述。",
+    "pitfall": "两模型的选择依据是“异质性检验结果”，不是研究者喜好；别把“随机效应模型”与“随机对照试验”混为一谈。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": [
+      "固定效应模型",
+      "随机效应模型"
+    ]
+  },
+  {
+    "rawId": "docx-p0013",
+    "source": "docx",
+    "docxIndex": 13,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 1,
+    "stem": "下列哪项不属于循证医学的基础( )",
+    "options": [
+      "A.素质良好的护士",
+      "B.最佳研究证据",
+      "C.临床流行病学的基本知识和方法",
+      "D.患者的参与和协作",
+      "E.必要的医疗环境和条件"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null,
+    "id": "ebm-008",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-01",
+      "docx-p0013"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      1
+    ],
+    "docxOriginalNumbers": [
+      1
+    ],
+    "docxIndices": [
+      13
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "A",
+    "docxAnswer": "A",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学五大基础是：素质良好的临床医生、最佳研究证据、临床流行病学基本方法和知识、患者的参与和协作、必要的医疗环境和条件。B、C、D、E四项均为原文要素；A把“临床医生”偷换成“护士”，不属于教材所列五基础，故选A。注意这不是说护士不重要（循证护理同样重要），而是本题严格考教材表述。与填空题第1题互为印证，属于送分题。",
+    "mnemonic": "五基础里是“医生”不是“护士”——看到护士选它就对了（本题问“不属于”）。",
+    "pitfall": "题干问“不属于”，别惯性选出正确要素；A的错误点在职业替换。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0016",
+    "source": "docx",
+    "docxIndex": 16,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 2,
+    "stem": "循证医学的证据来源不可是( )",
+    "options": [
+      "A.专著",
+      "B.科技期刊",
+      "C.与证据有关的数据库",
+      "D.医生口述资料",
+      "E.电子出版物"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null,
+    "id": "ebm-009",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-02",
+      "docx-p0016"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      2
+    ],
+    "docxOriginalNumbers": [
+      2
+    ],
+    "docxIndices": [
+      16
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "D",
+    "docxAnswer": "D",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学的证据必须是可查证、可评价的公开文献资料：专著（A）、科技期刊（B）、证据数据库如Cochrane图书馆（C）、电子出版物（E）都是合法来源。D“医生口述资料”无法系统检索、无法核查原始数据与设计，属于个人经验交流而非研究证据，不能作为循证医学的证据来源，故选D。个人经验在循证实践中仍有价值（三要素之一），但它不是“证据来源”。",
+    "mnemonic": "证据要能“查到、评到”：书刊库电子版都行，口说无凭。",
+    "pitfall": "区分“临床经验有价值”与“口述资料可作证据来源”——前者对，后者错。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0019",
+    "source": "docx",
+    "docxIndex": 19,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 3,
+    "stem": "临床研究的证据按照其质量可以分为四级,其中第二级是指( )",
+    "options": [
+      "A.多个质量可靠的随机对照试验",
+      "B.单个的大样本随机对照试验",
+      "C.设计很好的病例对照研究",
+      "D.设计很好的队列研究",
+      "E.专家意见"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-010",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-03",
+      "docx-p0019"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      3
+    ],
+    "docxOriginalNumbers": [
+      3
+    ],
+    "docxIndices": [
+      19
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "按本课程四级分级：一级=多个质量可靠的大样本RCT所做的系统评价/Meta分析；二级=单个的大样本随机对照试验（B）；三级=设计良好的队列研究、病例对照研究等观察性研究（C、D属于此级）；四级=专家意见、病例报告、传统综述等（E属于此级）。A“多个质量可靠的随机对照试验”若做成系统评价属一级，单独罗列并非二级的定义。故第二级选B。记忆抓手：一级看“多个+合成”，二级看“单个+大样本RCT”。",
+    "mnemonic": "一级多个合起来，二级单个大RCT，三级观察，四级专家。",
+    "pitfall": "易把A（多个RCT）误当二级——“多个RCT的系统评价”是一级；二级关键词是“单个”。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0022",
+    "source": "docx",
+    "docxIndex": 22,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 4,
+    "stem": "循证医学对于证据是否为最佳的严格评价包括三个层次,以下哪个是错误的( )",
+    "options": [
+      "A.评价证据的真实性",
+      "B.评价证据的可靠性",
+      "C.评价证据的时效性",
+      "D.评价证据对于临床医疗实践是否具有重要价值",
+      "E.分析是否能适用于所面临的临床问题"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null,
+    "id": "ebm-011",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-04",
+      "docx-p0022"
+    ],
+    "pdfPage": 1,
+    "pdfOriginalNumbers": [
+      4
+    ],
+    "docxOriginalNumbers": [
+      4
+    ],
+    "docxIndices": [
+      22
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "C",
+    "docxAnswer": "C",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "严格评价证据是否“最佳”的三个层次是：①真实性（内部真实性）——研究设计与实施是否科学、结果是否真实可靠（对应A、B，可靠性是真实性的应有之义）；②临床重要性——结果对临床实践是否具有重要价值、效应大小与精确度如何（对应D）；③临床适用性（外部真实性）——能否推广适用于自己面临的具体患者与情境（对应E）。“时效性”（C）虽然在实际检索中要考虑证据新旧，但不属于教材规定的三层次，故错误的选C。",
+    "mnemonic": "评证据三问：真不真（真实性）、值不值（重要性）、用得上用不上（适用性）。",
+    "pitfall": "“时效性”听起来合理但不是三层次之一；三层次=真实性、重要性、适用性。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0025",
+    "source": "docx",
+    "docxIndex": 25,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 5,
+    "stem": "对内在真实性的评价不需要考虑的因素有( )",
+    "options": [
+      "A.科研设计是否真实",
+      "B.诊断标准和纳入排除标准是否设计适当",
+      "C.研究结果的观测方法和指标是否正确",
+      "D.研究对象依从性是否良好",
+      "E.研究结果是否具有普遍性"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null,
+    "id": "ebm-012",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-05",
+      "docx-p0025"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      5
+    ],
+    "docxOriginalNumbers": [
+      5
+    ],
+    "docxIndices": [
+      25
+    ],
+    "chapter": "临床研究设计与偏倚",
+    "pdfAnswer": "E",
+    "docxAnswer": "E",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "内在真实性（internal validity）指研究本身的结果是否真实可靠，评价时看：科研设计是否科学真实（A）、诊断标准与纳入排除标准是否恰当（B）、观测方法与指标是否正确（C）、对象依从性是否良好（D），以及随机化、盲法、失访控制等。而E“研究结果是否具有普遍性”说的是结果能否外推到其他人群，属于外在真实性（外部真实性/适用性）的范畴，不是内在真实性要考虑的因素，故选E。",
+    "mnemonic": "内真=研究自己做得对不对；外真=结果能不能推广。普遍性属外真。",
+    "pitfall": "“普遍性/推广性”一律归外部真实性；内在真实性只管研究内部的偏倚控制。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0028",
+    "source": "docx",
+    "docxIndex": 28,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 6,
+    "stem": "下列哪项不符合系统评价的特征( )",
+    "options": [
+      "A.针对一个集中的临床问题",
+      "B.资料来源没有固定的方法、可能存在偏倚",
+      "C.在批判评价基础上收集证据",
+      "D.多是定量的综合",
+      "E.推论多建立在证据基础上"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-013",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-06",
+      "docx-p0028"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      6
+    ],
+    "docxOriginalNumbers": [
+      6
+    ],
+    "docxIndices": [
+      28
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "系统评价的特征：针对一个集中的临床问题（A对）；有明确、固定、可重复的检索与纳入方法，力求全面收集以减少偏倚；在严格批判性评价基础上筛选证据（C对）；常做定量综合即Meta分析（D对）；推论建立在证据基础上（E对）。B说“资料来源没有固定的方法、可能存在偏倚”，这恰恰是传统综述的缺点，与系统评价相反，故不符合系统评价特征的选B。本题与下一题（传统综述特点）是一对镜像题。",
+    "mnemonic": "系统评价=问题集中+方法固定+严格评价+定量综合；“没有固定方法”是传统综述。",
+    "pitfall": "看清题干问“不符合”；B是传统综述的特征，正是系统评价要克服的。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0031",
+    "source": "docx",
+    "docxIndex": 31,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 7,
+    "stem": "下列哪些不是传统综述的特点( )",
+    "options": [
+      "A.涉及问题的面比较广",
+      "B.资料的选择是非特异的,可能存在偏倚",
+      "C.没有固定的评估方法",
+      "D.多是定量的综合",
+      "E.推论有时建立在证据的基础上"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null,
+    "id": "ebm-014",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-07",
+      "docx-p0031"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      7
+    ],
+    "docxOriginalNumbers": [
+      7
+    ],
+    "docxIndices": [
+      31
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "D",
+    "docxAnswer": "D",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "传统综述的特点：涉及面广（A是）；资料选择非特异、可能带作者主观偏倚（B是）；没有固定统一的评估方法（C是）；推论有时建立在证据基础上、有时凭经验（E是）；综合方式多为定性描述而非定量合并。“多是定量的综合”（D）是系统评价/Meta分析的特征，不是传统综述的特点，故选D。对比记忆：传统综述广而松、定性为主；系统评价专而严、常定量。",
+    "mnemonic": "传统综述：面广、松散、定性；定量综合是Meta分析的招牌。",
+    "pitfall": "题干问“不是”传统综述的特点；D恰好张冠李戴了系统评价的特征。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0034",
+    "source": "docx",
+    "docxIndex": 34,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 8,
+    "stem": "Meta 分析不容易出现的偏倚有( )",
+    "options": [
+      "A.发表偏倚",
+      "B.文献库偏倚",
+      "C.纳入标准偏倚",
+      "D.失访偏倚",
+      "E.筛选者偏倚"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null,
+    "id": "ebm-015",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-08",
+      "docx-p0034"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      8
+    ],
+    "docxOriginalNumbers": [
+      8
+    ],
+    "docxIndices": [
+      34
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "D",
+    "docxAnswer": "D",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析是对已有研究的二次综合分析，其特有偏倚发生在“找文献、选文献、合文献”环节：发表偏倚（A，阳性结果更易发表）、文献库偏倚（B，数据库收录偏向发达国家/英文文献）、纳入标准偏倚（C，自定标准取舍研究）、筛选者偏倚（E，筛选者主观意愿）以及语言偏倚等。而失访偏倚（D）是原始研究（如RCT、队列研究）随访过程中对象流失造成的偏倚，属于原始研究层面，不是Meta分析这一文献综合过程本身容易出现的偏倚，故选D。",
+    "mnemonic": "Meta偏倚都在“文献”上：发表、库、纳入、筛选、语言；失访是原始研究的事。",
+    "pitfall": "失访偏倚确实存在于被纳入的原始研究里，但题目问Meta分析过程本身——层次别混。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0037",
+    "source": "docx",
+    "docxIndex": 37,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 9,
+    "stem": "Meta 分析属于( )",
+    "options": [
+      "A.观察性研究",
+      "B.理论性研究",
+      "C.实验性研究",
+      "D.分析性研究",
+      "E.数学模型研究"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null,
+    "id": "ebm-016",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-09",
+      "docx-p0037"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      9
+    ],
+    "docxOriginalNumbers": [
+      9
+    ],
+    "docxIndices": [
+      37
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "A",
+    "docxAnswer": "A",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析只是收集、评价并统计合并已完成的同类研究结果，研究者不施加干预、不随机分组、不直接随访观察对象，本质上是对既有研究资料的观察与综合，因此属于观察性研究（A），更具体说是二次研究/描述性综合分析。它不是实验性研究（C，需人为干预），也不是纯理论（B）或数学模型研究（E）；D“分析性研究”通常指病例对照、队列等病因分析设计，不是对Meta分析的归类。即使纳入的全是RCT，Meta分析本身仍是观察性的——这是高频考点，多选第27、28题反复考。",
+    "mnemonic": "Meta分析=看别人做过的研究=观察性（二次）研究；纳入RCT也不改变它的身份。",
+    "pitfall": "最大陷阱：以为“合并的是RCT所以是实验性研究”——错，性质看自身设计而非纳入文献。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0040",
+    "source": "docx",
+    "docxIndex": 40,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 10,
+    "stem": "循证医学就是( )",
+    "options": [
+      "A.系统评价",
+      "B.Meta 分析",
+      "C.临床流行病学",
+      "D.查找证据的医学",
+      "E.最佳证据、临床经验和病人价值的有机结合"
+    ],
+    "originalAnswer": "E",
+    "originalExplanation": null,
+    "id": "ebm-017",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-10",
+      "docx-p0040"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      10
+    ],
+    "docxOriginalNumbers": [
+      10
+    ],
+    "docxIndices": [
+      40
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "E",
+    "docxAnswer": "E",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "E",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Sackett经典定义：循证医学是“慎重、准确和明智地应用当前所能获得的最佳研究证据，同时结合医生的个人专业技能和临床经验，考虑患者的价值和愿望，将三者完美结合制定出治疗措施”。即最佳证据＋临床经验＋病人价值三要素有机结合（E）。系统评价（A）、Meta分析（B）只是产生/综合证据的方法，临床流行病学（C）是方法学基础，“查找证据的医学”（D）把循证简化成检索，均以偏概全。",
+    "mnemonic": "循证医学=最佳证据+临床经验+患者价值，三合一才是完整定义。",
+    "pitfall": "别把循证医学等同于Meta分析或“查文献”；缺任何一要素都不是循证。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0043",
+    "source": "docx",
+    "docxIndex": 43,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 11,
+    "stem": "循证医学实践的核心是( )",
+    "options": [
+      "A.素质良好的临床医生",
+      "B.最佳的研究证据",
+      "C.临床流行病学基本方法和知识",
+      "D.患者的参与和合作",
+      "E.必要的医疗环境和条件"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-018",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-11",
+      "docx-p0043"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      11
+    ],
+    "docxOriginalNumbers": [
+      11
+    ],
+    "docxIndices": [
+      43
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "在循证医学五基础中，“最佳的研究证据”是实践的核心（B）——循证医学区别于传统经验医学的根本就在于决策以当前最佳证据为依据。素质良好的临床医生（A）是实践的主体/关键执行者，临床流行病学方法（C）是方法学工具，患者参与合作（D）体现价值取向，医疗环境条件（E）是保障，但都不称“核心”。注意措辞陷阱：“核心=最佳研究证据”，“基础/主体=医生”，两者常互换出干扰项。",
+    "mnemonic": "核心是“证据”，主体是“医生”——问核心选最佳研究证据。",
+    "pitfall": "A（医生）是最强干扰项：医生是五基础之首、实践主体，但“核心”一词专指最佳证据。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0046",
+    "source": "docx",
+    "docxIndex": 46,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 12,
+    "stem": "循证医学所收集的证据中,质量最佳者为( )",
+    "options": [
+      "A.单个的大样本随机对照试验",
+      "B.队列研究",
+      "C.病例对照研究",
+      "D.基于多个质量可靠的大样本随机对照试验所做的系统评价",
+      "E.专家意见"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null,
+    "id": "ebm-019",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-12",
+      "docx-p0046"
+    ],
+    "pdfPage": 2,
+    "pdfOriginalNumbers": [
+      12
+    ],
+    "docxOriginalNumbers": [
+      12
+    ],
+    "docxIndices": [
+      46
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "D",
+    "docxAnswer": "D",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "按证据质量金字塔（本课程四级口径）：最高层是基于多个质量可靠的大样本RCT所做的系统评价/Meta分析（D）——多研究合并增大样本量、平衡各研究偏倚，结论最稳健；其次是单个大样本RCT（A）；再次队列研究（B）、病例对照研究（C）等观察性研究；专家意见（E）级别最低。故质量最佳者选D。与第3题（二级=单个大样本RCT）配套记忆：一级D、二级A。",
+    "mnemonic": "证据之王：多个可靠RCT的系统评价；单个大RCT只能排第二。",
+    "pitfall": "A与D只差“单个/多个+系统评价”几个字，读题要抠字眼。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0049",
+    "source": "docx",
+    "docxIndex": 49,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 13,
+    "stem": "Meta 分析在合并各个独立研究结果前应进行( )",
+    "options": [
+      "A.相关性检验",
+      "B.异质性检验",
+      "C.回归分析",
+      "D.图示研究",
+      "E.标准化"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-020",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-13",
+      "docx-p0049"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      13
+    ],
+    "docxOriginalNumbers": [
+      13
+    ],
+    "docxIndices": [
+      49
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析合并前的规定动作是异质性检验（B）：判断各独立研究结果是否同质、能否合并（常用Q检验、I²统计量）。同质→固定效应模型加权合并；存在异质性→分析来源（亚组分析、Meta回归、敏感性分析），必要时用随机效应模型；异质性过大则不宜定量合并。相关性检验（A）、回归分析（C）、图示（D）、标准化（E）都不是合并前的必经步骤。流程口诀：先异质、后合并。",
+    "mnemonic": "合并之前先问一句：这些研究“合得来”吗？——异质性检验。",
+    "pitfall": "别跳过异质性检验直接合并；“先检验异质性，再选模型”是固定顺序。",
+    "isKey": true,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0052",
+    "source": "docx",
+    "docxIndex": 52,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 14,
+    "stem": "异质性检验的目的是( )",
+    "options": [
+      "A.评价研究结果的不一致性",
+      "B.检查各个独立研究的结果是否具有一致性(可合并性)",
+      "C.评价一定假设条件下所获效应合并值的稳定性",
+      "D.增加统计学检验效能",
+      "E.计算假如能使研究结论逆转所需的阴性结果的报告数"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-021",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-14",
+      "docx-p0052"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      14
+    ],
+    "docxOriginalNumbers": [
+      14
+    ],
+    "docxIndices": [
+      52
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "异质性检验的目的：检查各独立研究的结果是否具有一致性（同质性），即判断它们能否合并、该用什么模型合并（B）。最强干扰项A“评价研究结果的不一致性”只说了现象描述，未点出“判断可合并性”这一根本目的，教材标准答案为B。其余选项各有归属：C“评价一定假设条件下合并值的稳定性”是敏感性分析；D“增加统计学检验效能”是Meta分析整体的目的之一；E“计算使结论逆转所需的阴性报告数”是失效安全数。一题串起四个概念，值得精记。",
+    "mnemonic": "异质性检验=可合并性体检；稳定性归敏感性分析，翻盘数归失效安全数。",
+    "pitfall": "A与B高度相似：B强调“一致性/可合并性”这一目的，比A的泛泛“不一致性”更准确，考试选B。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0055",
+    "source": "docx",
+    "docxIndex": 55,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 15,
+    "stem": "发表偏倚是指( )",
+    "options": [
+      "A.有“统计学意义”的研究结果较“无统计学意义”和无效的研究结果被报告和发表的可能性更大",
+      "B.世界上几个主要的医学文献检索库绝大部分来自发达国家,发展中国家比例很小",
+      "C.研究者往往根据需要自定一个纳入标准来决定某些研究的纳入与否",
+      "D.研究结果的筛选过程中筛选者主观意愿的影响而引入的偏倚",
+      "E.只检索了某种语言的文献资料"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null,
+    "id": "ebm-022",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-15",
+      "docx-p0055"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      15
+    ],
+    "docxOriginalNumbers": [
+      15
+    ],
+    "docxIndices": [
+      55
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "A",
+    "docxAnswer": "A",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "发表偏倚的定义：有“统计学意义”（阳性）的研究结果比“无统计学意义”（阴性）和无效的结果更容易被投稿、接受和发表（A），导致文献库里阳性研究比例虚高，Meta分析据此合并会夸大疗效。其余选项分别是别的偏倚：B=文献库偏倚（数据库收录偏向发达国家）；C=纳入标准偏倚；D=筛选者偏倚；E=英语偏倚（语言偏倚）。这五个定义在本题库反复轮考，建议整组背下。",
+    "mnemonic": "发表偏倚=“阳性易见刊、阴性进抽屉”；抽屉问题（file drawer problem）。",
+    "pitfall": "五个偏倚定义互为干扰项，抓住各自关键词：发表看阴阳性、库看国家、纳入看标准、筛选看主观、英语看语言。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0058",
+    "source": "docx",
+    "docxIndex": 58,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 16,
+    "stem": "失效安全数主要用来估计( )",
+    "options": [
+      "A.文献库偏倚",
+      "B.发表偏倚",
+      "C.纳入标准偏倚",
+      "D.筛选者偏倚",
+      "E.英语偏倚"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-023",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-16",
+      "docx-p0058"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      16
+    ],
+    "docxOriginalNumbers": [
+      16
+    ],
+    "docxIndices": [
+      58
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "失效安全数（fail-safe number，Nfs）：计算需要多少个结果为阴性（无效）的未发表研究，才能把当前Meta分析的阳性结论翻转为无统计学意义，主要用来估计发表偏倚的影响（B）——因为发表偏倚的本质正是大量阴性结果没发表、藏在“抽屉”里。所需阴性研究数越多，说明现有结论越不怕未发表文献的冲击。它不用于估计文献库偏倚（A）、纳入标准偏倚（C）、筛选者偏倚（D）或英语偏倚（E）。",
+    "mnemonic": "失效安全数专管发表偏倚：数一数要多少篇“抽屉阴性文”才能翻盘。",
+    "pitfall": "别与敏感性分析（查偏倚/稳定性）、漏斗图（图形提示偏倚）的用途张冠李戴。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0061",
+    "source": "docx",
+    "docxIndex": 61,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 17,
+    "stem": "失效安全数越大,说明( )",
+    "options": [
+      "A.Meta 分析的各个独立研究的同质性越好",
+      "B.Meta 分析的各个独立研究的同质性越差",
+      "C.Meta 分析的结果越稳定,结论被推翻的可能性越小",
+      "D.Meta 分析的结果越不稳定,结论被推翻的可能性越大",
+      "E.Meta 分析的结果可靠性越差"
+    ],
+    "originalAnswer": "C",
+    "originalExplanation": null,
+    "id": "ebm-024",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-17",
+      "docx-p0061"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      17
+    ],
+    "docxOriginalNumbers": [
+      17
+    ],
+    "docxIndices": [
+      61
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "C",
+    "docxAnswer": "C",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "C",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "失效安全数越大＝需要更多未发表的阴性研究才能推翻当前结论＝现实中不太可能藏有这么多阴性文献＝Meta分析结果越稳定、结论被推翻的可能性越小（C）。反之失效安全数很小（比如只有几篇）时，少量未发表阴性结果就可能翻转结论，提示结果不稳。A、B说的是同质性好坏，那是异质性检验的事；D、E方向说反了。",
+    "mnemonic": "失效安全数越大越“安全”：翻盘门槛高，结论稳。",
+    "pitfall": "方向别记反：大→稳→难推翻；它衡量稳定性，不衡量同质性。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0064",
+    "source": "docx",
+    "docxIndex": 64,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 18,
+    "stem": "如果漏斗图呈明显的不对称,说明( )",
+    "options": [
+      "A.Meta 分析统计学检验效能不够",
+      "B.Meta 分析的各个独立研究的同质性差",
+      "C.Meta 分析的合并效应值没有统计学意义",
+      "D.Meta 分析可能存在偏倚",
+      "E.Meta 分析的结果更为可靠"
+    ],
+    "originalAnswer": "D",
+    "originalExplanation": null,
+    "id": "ebm-025",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-18",
+      "docx-p0064"
+    ],
+    "pdfPage": 3,
+    "pdfOriginalNumbers": [
+      18
+    ],
+    "docxOriginalNumbers": [
+      18
+    ],
+    "docxIndices": [
+      64
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "D",
+    "docxAnswer": "D",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "D",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "漏斗图以各研究效应量为横轴、样本量/精确度为纵轴：大样本研究集中在顶部窄口，小样本研究散布底部两侧，无偏倚时呈对称倒漏斗。明显不对称提示可能存在偏倚（D），最常见是发表偏倚（小样本阴性研究缺失一角），也可能由研究质量差异、真实异质性等造成——所以规范表述是“可能存在偏倚”而非断定某一种。A检验效能、B同质性、C合并值有无统计学意义都不能由漏斗图形状直接得出；E说反了。",
+    "mnemonic": "漏斗歪了=可能有偏倚（最常指发表偏倚）；漏斗对称才安心。",
+    "pitfall": "不对称≠一定是发表偏倚，规范答案用“可能存在偏倚”；也别把它当异质性检验工具。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0067",
+    "source": "docx",
+    "docxIndex": 67,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 19,
+    "stem": "Meta 分析过程中,主要的统计内容包括( )",
+    "options": [
+      "A.对各独立研究结果进行异质性检验,并根据检验结果选择适当的模型加权合并各研究的统计量",
+      "B.对各独立研究结果进行异质性检验和计算失效安全数",
+      "C.计算各独立研究的效应大小后按 Menthal-Haenszel 法进行合并分析",
+      "D.计算各独立研究的效应大小和合并后的综合效应",
+      "E.对各独立研究结果进行异质性检验和 Menthal-Haenszel 分层分析"
+    ],
+    "originalAnswer": "A",
+    "originalExplanation": null,
+    "id": "ebm-026",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-19",
+      "docx-p0067"
+    ],
+    "pdfPage": [
+      3,
+      4
+    ],
+    "pdfOriginalNumbers": [
+      19
+    ],
+    "docxOriginalNumbers": [
+      19
+    ],
+    "docxIndices": [
+      67
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "A",
+    "docxAnswer": "A",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "A",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "原卷选项C、E中“Menthal-Haenszel”为拼写错误，规范名称应为“Mantel-Haenszel法”（PDF源作“Mental-Haenszel”，DOCX源作“Menthal-Haenszel”）。按任务要求保留选项原文不改，不影响正确答案A。",
+    "explanation": "Meta分析的主要统计内容是一条完整链路：先对各独立研究做异质性检验，再根据检验结果选择适当模型（固定/随机效应），加权合并各研究统计量得到综合效应（A）。B只列了异质性检验+失效安全数，漏掉核心的“合并”；C、E提到的Mantel-Haenszel法只是固定效应模型下的一种具体合并算法，不能概括全部统计内容，且原卷将其误拼为“Menthal-Haenszel”；D只算效应大小与综合效应，缺了前置的异质性检验与模型选择。A最全面准确。",
+    "mnemonic": "Meta统计三步曲：异质性检验→选模型→加权合并；M-H法只是合并算法之一。",
+    "pitfall": "C/E的“Menthal-Haenszel”是原卷拼写错误（应为Mantel-Haenszel），且以偏概全；选最完整的A。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0070",
+    "source": "docx",
+    "docxIndex": 70,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 20,
+    "stem": "Meta 分析中敏感性分析主要用于( )",
+    "options": [
+      "A.控制偏倚",
+      "B.检查偏倚",
+      "C.评价偏倚的大小",
+      "D.计算偏倚的大小",
+      "E.校正偏倚"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-027",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-20",
+      "docx-p0070"
+    ],
+    "pdfPage": 4,
+    "pdfOriginalNumbers": [
+      20
+    ],
+    "docxOriginalNumbers": [
+      20
+    ],
+    "docxIndices": [
+      70
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "敏感性分析：通过改变分析条件（如剔除低质量/争议研究、更换效应模型、调整纳入标准）后重复Meta分析，观察合并结果是否发生实质变化，从而检查偏倚及结论的稳健性（B）。它是“检查/探测”手段：结果稳定说明结论可靠，结果翻转说明存在影响结论的偏倚或不稳定因素。它本身不能控制（A）、评价大小（C）、计算大小（D）或校正（E）偏倚——控制偏倚靠原始研究设计与严格纳入标准，敏感性分析只负责事后检验稳定性。",
+    "mnemonic": "敏感性分析=换个条件再算一遍，看结论变不变——只“检查”不“治疗”。",
+    "pitfall": "五个动词选项（控制/检查/评价/计算/校正）里选“检查”；它发现不了偏倚的具体数值。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0073",
+    "source": "docx",
+    "docxIndex": 73,
+    "section": "二、选择题（A型题）",
+    "type": "单选",
+    "originalNumber": 21,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.循证医学实践得到的最佳证据在用于具体病人的时候具有特殊性,必须因人而异",
+      "B.循证医学实践将为临床决策提供依据,因此唯一强调的是证据",
+      "C.循证医学不等于 Meta 分析",
+      "D.循证医学实践不一定会降低医疗费用",
+      "E.循证医学实践得到的证据并非一成不变"
+    ],
+    "originalAnswer": "B",
+    "originalExplanation": null,
+    "id": "ebm-028",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-单选-21",
+      "docx-p0073"
+    ],
+    "pdfPage": 4,
+    "pdfOriginalNumbers": [
+      21
+    ],
+    "docxOriginalNumbers": [
+      21
+    ],
+    "docxIndices": [
+      73
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "B",
+    "docxAnswer": "B",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": "B",
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "逐项判断：A对——最佳证据来自群体研究，用于具体病人必须结合个体情况因人而异（外部真实性问题）；B错——循证医学强调最佳证据、临床经验、患者价值三者结合，绝非“唯一强调证据”，这正是本题要选的错误说法；C对——循证医学≠Meta分析，后者只是方法之一；D对——循证实践可能推荐更贵但更有效的方案，不一定降低费用；E对——证据随新研究不断更新，并非一成不变。故选B。",
+    "mnemonic": "看到“唯一”“只要…就…”这类绝对化表述先警惕：循证是三结合，不是唯证据论。",
+    "pitfall": "D项“不一定降低医疗费用”是正确说法，别误选；本题选“错误”的B。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0077",
+    "source": "docx",
+    "docxIndex": 77,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 22,
+    "stem": "下列说法正确的是( )",
+    "options": [
+      "A.循证医学实践的第一步是全面收集证据",
+      "B.循证医学的核心是医师的良好技能",
+      "C.循证医学强调的是科学证据及其质量,因此医师的经验可以忽略",
+      "D.循证医学注重后效评价,止于至善",
+      "E.循证医学不能解决所有的临床问题"
+    ],
+    "originalAnswer": "DE",
+    "originalExplanation": null,
+    "id": "ebm-029",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-22",
+      "docx-p0077"
+    ],
+    "pdfPage": 4,
+    "pdfOriginalNumbers": [
+      22
+    ],
+    "docxOriginalNumbers": [
+      22
+    ],
+    "docxIndices": [
+      77
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "DE",
+    "docxAnswer": "DE",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "选正确说法。A错：循证实践五步法的第一步是“提出（结构化）临床问题”，之后才是检索/收集证据——先有问题再找证据；B错：循证医学的核心是“最佳研究证据”，医师良好技能是重要基础但不是核心；C错：医师经验是三要素之一，绝不可忽略，证据不足时经验尤其重要；D对：第五步“后效评价”，评价应用效果、持续改进，即“止于至善”；E对：受证据缺乏、外部真实性等限制，循证医学不能解决所有临床问题。故答案DE。",
+    "mnemonic": "第一步是提问题不是搜文献；核心是证据不是技能；经验不能丢；后效评价止于至善。",
+    "pitfall": "A最具迷惑性——“全面收集证据”是第二步；B把“基础/主体”偷换成“核心”。",
+    "isKey": true,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0080",
+    "source": "docx",
+    "docxIndex": 80,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 23,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.循证医学不否定医师个人经验,但绝不盲从经验",
+      "B.循证医学实践可以解决所有的临床问题",
+      "C.只要掌握了系统评价过程,也就掌握了循证医学实践的全部",
+      "D.实施循证医学意味着医生要结合当前最好的研究证据、临床经验和病人的意见",
+      "E.当高质量的研究证据不存在时,前人或个人的实践经验可能是目前最好的证据"
+    ],
+    "originalAnswer": "BC",
+    "originalExplanation": null,
+    "id": "ebm-030",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-23",
+      "docx-p0080"
+    ],
+    "pdfPage": 4,
+    "pdfOriginalNumbers": [
+      23
+    ],
+    "docxOriginalNumbers": [
+      23
+    ],
+    "docxIndices": [
+      80
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "BC",
+    "docxAnswer": "BC",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "B",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "选错误说法。A对：循证医学不否定个人经验，但反对盲从经验，经验须接受证据检验；B错：证据缺乏领域（罕见病、外科术式、护理干预等）常无高质量研究可用，循证实践不可能解决所有临床问题；C错：掌握系统评价只是掌握了证据综合的一种方法，循证实践还包括提出问题、检索、严格评价、结合患者应用与后效评价等完整环节；D对：这正是三要素结合的标准表述；E对：无高质量证据时，前人或个人实践经验可能就是当前可得的最佳证据。故答案BC。",
+    "mnemonic": "两句大话必错：“解决所有问题”“系统评价=循证全部”。",
+    "pitfall": "本题选“错误”项；A、D、E都是教材原话式的正确表述，别反向勾选。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0083",
+    "source": "docx",
+    "docxIndex": 83,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 24,
+    "stem": "循证医学发展的背景包括( )",
+    "options": [
+      "A.按传统方法解决临床问题有一定局限",
+      "B.繁忙的临床工作与知识的快速更新和扩容形成的尖锐矛盾",
+      "C.日益尖锐的卫生经济学问题对平衡价格/效益的依据提出了更严格的要求",
+      "D.临床治疗由单纯的症状控制转向对治疗转归与质量的重视",
+      "E.市场经济的冲击,使一些医生因追求商业利益而热衷于可能没有验证也没有结果的治疗"
+    ],
+    "originalAnswer": "ABCDE",
+    "originalExplanation": null,
+    "id": "ebm-031",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-24",
+      "docx-p0083"
+    ],
+    "pdfPage": 4,
+    "pdfOriginalNumbers": [
+      24
+    ],
+    "docxOriginalNumbers": [
+      24
+    ],
+    "docxIndices": [
+      83
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "ABCDE",
+    "docxAnswer": "ABCDE",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "循证医学兴起的背景，五项全对：A——传统经验医学解决临床问题有局限（个人经验样本小、易偏倚、更新慢）；B——临床工作繁忙与医学知识爆炸式更新扩容矛盾尖锐，医生无暇遍读文献，需要高效证据服务；C——卫生经济学压力要求权衡价格/效益，决策须有据可依；D——医学模式转变：从单纯控制症状转向重视治疗转归与生命质量（对应填空第3题的终点指标思想）；E——市场经济冲击下，部分医生追逐商业利益热衷于未经验证的治疗，需要用证据规范医疗行为。五条分别对应“传统局限、信息过载、经济压力、模式转变、利益乱象”，全选ABCDE。",
+    "mnemonic": "背景五连：传统局限、知识爆炸、经济压力、重转归、防逐利——全选。",
+    "pitfall": "E项看似“超纲”实为教材原文背景之一，别因表述口语化而漏选。",
+    "isKey": false,
+    "difficulty": "基础",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0086",
+    "source": "docx",
+    "docxIndex": 86,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 25,
+    "stem": "Meta 分析的目的是( )",
+    "options": [
+      "A.增加检验效能",
+      "B.定量估计研究效应的平均水平",
+      "C.评价研究结果的不一致性",
+      "D.寻找新的假说和研究思路",
+      "E.估计偏倚大小"
+    ],
+    "originalAnswer": "ABCD",
+    "originalExplanation": null,
+    "id": "ebm-032",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-25",
+      "docx-p0086"
+    ],
+    "pdfPage": [
+      4,
+      5
+    ],
+    "pdfOriginalNumbers": [
+      25
+    ],
+    "docxOriginalNumbers": [
+      25
+    ],
+    "docxIndices": [
+      86
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "ABCD",
+    "docxAnswer": "ABCD",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "Meta分析的目的（教材四条）：A——合并多个研究增大样本量，提高统计学检验效能，让单个研究测不出的效应变显著；B——定量估计研究效应的平均水平（给出合并效应量及其置信区间）；C——评价各研究结果的不一致性（异质性），并探讨差异来源；D——通过亚组分析等发现新问题，提出新的假说和研究思路。E“估计偏倚大小”不是Meta分析的目的——偏倚只能借助漏斗图、失效安全数、敏感性分析等手段检查和间接估计，无法精确“估计大小”，故不选E。答案ABCD。",
+    "mnemonic": "目的四条：增效能、估均值、查异质、生假说；“估计偏倚大小”不在其中。",
+    "pitfall": "E是惯用陷阱：Meta分析能“检查/提示”偏倚，但不能定量估计偏倚大小。",
+    "isKey": true,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0089",
+    "source": "docx",
+    "docxIndex": 89,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 26,
+    "stem": "进行 Meta 分析时,如果纳入和排除标准制定过严,那么( )",
+    "options": [
+      "A.各独立研究的同质性很好",
+      "B.符合要求的文献很多",
+      "C.可能会失去增加统计学功效、定量估计研究效应平均水平的意义",
+      "D.降低了 Meta 分析结果的可靠性和有效性",
+      "E.没有影响"
+    ],
+    "originalAnswer": "AC",
+    "originalExplanation": null,
+    "id": "ebm-033",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-26",
+      "docx-p0089"
+    ],
+    "pdfPage": 5,
+    "pdfOriginalNumbers": [
+      26
+    ],
+    "docxOriginalNumbers": [
+      26
+    ],
+    "docxIndices": [
+      89
+    ],
+    "chapter": "系统评价与Meta分析",
+    "pdfAnswer": "AC",
+    "docxAnswer": "AC",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "A",
+      "C"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "纳入排除标准过严的双刃剑：A对——留下的研究高度相似，同质性很好；C对——但合格文献骤减，可能只剩一两项研究，失去Meta分析“增大样本量、提高检验效能、定量估计平均效应”的意义，甚至退化为单个研究。B错——标准越严符合的文献越少而非越多；D错——就纳入研究本身而言同质性好、内部可靠性并不因此降低，受损的是代表性/外部适用性与合并的意义，教材口径不选D；E错——显然有影响。答案AC。启示：纳排标准要宽严适度，兼顾同质性与数量。",
+    "mnemonic": "标准过严：同质好了、文献没了、合并白做了——AC。",
+    "pitfall": "D最易误选：过严损害的是“可合并的意义与外推性”，教材不认为它直接降低结果可靠性。",
+    "isKey": false,
+    "difficulty": "拔高",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0092",
+    "source": "docx",
+    "docxIndex": 92,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 27,
+    "stem": "下列说法错误的是( )",
+    "options": [
+      "A.Meta 分析是一种观察性研究",
+      "B.Meta 分析能排除原始研究中的偏倚",
+      "C.Meta 分析的目的是比较和综合多个同类研究的结果",
+      "D.针对随机对照试验所做的 Meta 分析结论更为可靠",
+      "E.Meta 分析结果的真实性与各个独立研究质量没有关系"
+    ],
+    "originalAnswer": "BE",
+    "originalExplanation": null,
+    "id": "ebm-034",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-27",
+      "docx-p0092"
+    ],
+    "pdfPage": 5,
+    "pdfOriginalNumbers": [
+      27
+    ],
+    "docxOriginalNumbers": [
+      27
+    ],
+    "docxIndices": [
+      92
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "BE",
+    "docxAnswer": "BE",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "B",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "选错误说法。A对：Meta分析自身不施加干预，属观察性（二次）研究——与单选第9题同考点；B错：Meta分析不能排除原始研究中的偏倚，“垃圾进、垃圾出”，原始研究有偏倚会被带入甚至放大，只能通过严格纳排与敏感性分析减轻影响；C对：比较和综合多个同类研究结果正是Meta分析的定义性目的；D对：RCT本身偏倚控制好，基于RCT的Meta分析结论更可靠；E错：Meta分析结果的真实性高度依赖各独立研究的质量，绝非“没有关系”。故答案BE。",
+    "mnemonic": "Meta两大铁律：自身是观察性研究；垃圾进垃圾出——不能洗白原始偏倚。",
+    "pitfall": "B、E都夸大了Meta分析的能力；A虽反直觉（合并RCT仍是观察性）但是正确说法，不选。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  },
+  {
+    "rawId": "docx-p0095",
+    "source": "docx",
+    "docxIndex": 95,
+    "section": "二、选择题（X型题）",
+    "type": "多选",
+    "originalNumber": 28,
+    "stem": "下列说法正确的是( )",
+    "options": [
+      "A.Meta 分析是一种观察性研究",
+      "B.Meta 分析一般不对各独立研究中的每个观察对象的原始数据进行分析",
+      "C.报告 Meta 分析结果时,可不考虑研究背景和实际意义",
+      "D.Meta 分析的结论推广时应注意分析干预对象特征、干预场所、干预措施以及依从性等方面的差异",
+      "E.Meta 分析可能得不出明确的结论"
+    ],
+    "originalAnswer": "ABDE",
+    "originalExplanation": null,
+    "id": "ebm-035",
+    "sources": [
+      "docx",
+      "pdf"
+    ],
+    "rawIds": [
+      "pdf-多选-28",
+      "docx-p0095"
+    ],
+    "pdfPage": 5,
+    "pdfOriginalNumbers": [
+      28
+    ],
+    "docxOriginalNumbers": [
+      28
+    ],
+    "docxIndices": [
+      95
+    ],
+    "chapter": "循证医学总论",
+    "pdfAnswer": "ABDE",
+    "docxAnswer": "ABDE",
+    "answerConflict": false,
+    "duplicateCount": 2,
+    "verifiedAnswer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "hasErrata": false,
+    "errataNote": "",
+    "sourceNote": "",
+    "explanation": "选正确说法。A对：Meta分析是观察性研究（二次研究）；B对：常规Meta分析基于各研究报告的汇总统计量（效应量、率、均数等）进行合并，一般不逐个分析每位观察对象的原始数据（拿到个体数据的是IPD-Meta分析，属特殊情形）；C错：报告结果必须交代研究背景与实际临床意义，统计显著≠临床有意义；D对：推广结论时要比较干预对象特征、场所、措施、依从性等差异——即外部真实性考量；E对：研究太少、异质性太大或证据不足时，Meta分析可能得不出明确结论。答案ABDE。",
+    "mnemonic": "Meta用汇总数据不用个体原始数据；结论外推看对象、场所、措施、依从性。",
+    "pitfall": "C的“可不考虑背景和实际意义”违背临床应用原则，是唯一错误项，别漏排。",
+    "isKey": false,
+    "difficulty": "中等",
+    "clozeKeywords": []
+  }
+]
